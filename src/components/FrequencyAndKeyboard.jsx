@@ -36,7 +36,7 @@ export default function FrequencyAndKeyboard({
           </span>
           {selectedCipher && !isSolved && (
             <span style={{ color: 'var(--accent)' }}>
-              Enigma rule: {selectedCipher} cannot be {selectedCipher}
+              {selectedCipher} cannot be {selectedCipher}
             </span>
           )}
         </h3>
@@ -66,7 +66,7 @@ export default function FrequencyAndKeyboard({
                 onClick={() => onGuessLetter(plainCh)}
                 title={
                   isForbidden
-                    ? `Enigma rule: ${selectedCipher} can never map to itself`
+                    ? `${selectedCipher} can never map to itself`
                     : isUsed
                       ? `Assigned to ${assignedCiphers.join(', ')}`
                       : `Assign ${plainCh}`

@@ -58,7 +58,7 @@ export default function SplashScreen({ onComplete }) {
     >
       <div className="splash-card">
         <div className={`splash-stamp ${allSolved ? 'visible' : ''}`}>SOLVED!</div>
-        <div className="splash-kicker">The Daily Enigma Gazette · Special Edition</div>
+        <div className="splash-kicker">The Daily Cryptogram Gazette · Special Edition</div>
 
         <div className="splash-tiles" aria-label="Solving UNDERPANTS into CRYPTOGRAM">
           {SPLASH_CIPHER.split('').map((cipherCh, idx) => {

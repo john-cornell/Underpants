@@ -488,7 +488,7 @@ export default function App() {
       }
 
       if (upper === selectedCipher) {
-        setStatusNotice(`Enigma rule: "${selectedCipher}" can never decode to itself!`);
+        setStatusNotice(`"${selectedCipher}" can never decode to itself!`);
         return;
       }
 
@@ -862,7 +862,7 @@ export default function App() {
         <header className="masthead">
           <div className="masthead-meta">
             <span>Vol. I · {todayFormatted}</span>
-            <span>Enigma-Grade Substitution · Zero Self-Mappings (Never A→A)</span>
+            <span>Substitution Cipher · Zero Self-Mappings (Never A→A)</span>
             <button
               type="button"
               className="btn btn-ghost"
@@ -938,7 +938,7 @@ export default function App() {
                 </button>
               </div>
 
-              <span className="enigma-badge">Enigma Derangement Active</span>
+              <span className="enigma-badge">Zero Self-Mappings (Never A→A)</span>
             </div>
           </div>
 
