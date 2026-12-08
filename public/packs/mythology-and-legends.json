@@ -1,0 +1,184 @@
+{
+  "id": "mythology-and-legends",
+  "title": "Mythology, Folklore & Tall Tales",
+  "description": "Timeless wisdom, tricksters, labyrinths, and heroic misadventures from Greek, Norse, and world mythology.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "myth-01",
+      "text": "Never fly too close to the sun on borrowed wax wings, nor too close to the sea where the salt spray weighs you down.",
+      "author": "Daedalus",
+      "source": "Greek Mythology",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-02",
+      "text": "A single ball of crimson thread saved Theseus from the labyrinth when brute strength alone would have left him lost forever.",
+      "author": "Classical Lore",
+      "source": "Ariadne's Thread",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-03",
+      "text": "Beware of wooden horses left outside your city gates by rivals who suddenly claim they are sailing home.",
+      "author": "Trojan Chronicles",
+      "source": "The Iliad & Aeneid",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-04",
+      "text": "When Pandora lifted the forbidden lid, every sorrow escaped into the world, leaving quiet hope waiting at the very bottom.",
+      "author": "Hesiod",
+      "source": "Works and Days",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-05",
+      "text": "King Midas learned too late that turning every crust of bread and goblet of water into solid gold is a terrible way to dine.",
+      "author": "Ovid",
+      "source": "Metamorphoses",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-06",
+      "text": "Odysseus lashed himself to the wooden mast so he could hear the Sirens sing without steering his crew onto the jagged rocks.",
+      "author": "Homer",
+      "source": "The Odyssey",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-07",
+      "text": "Odin traded one sharp eye at the well of Mimir because true wisdom is never purchased at a bargain price.",
+      "author": "Norse Edda",
+      "source": "Prose Edda",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-08",
+      "text": "Two ravens named Thought and Memory fly across the nine realms each morning and whisper all the world's news into Odin's ear.",
+      "author": "Norse Edda",
+      "source": "Huginn and Muninn",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-09",
+      "text": "Anansi the clever spider outwitted the sky god not with a spear, but with a calabash, a vine, and an endless supply of nerve.",
+      "author": "West African Folklore",
+      "source": "Ashanti Tales",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-10",
+      "text": "Sisyphus pushed his heavy boulder up the steep slope each dawn, proving that stubbornness can outlast even the gods.",
+      "author": "Greek Mythology",
+      "source": "Underworld Tales",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-11",
+      "text": "The Sphinx guarded the dusty road to Thebes with a single riddle about a creature that walks on four legs, then two, then three.",
+      "author": "Sophocles",
+      "source": "Oedipus Rex",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-12",
+      "text": "Prometheus stole a spark of bright fire from Olympus and carried it to shivering mortals hidden inside a hollow fennel stalk.",
+      "author": "Hesiod",
+      "source": "Theogony",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-13",
+      "text": "Perseus never looked directly at Medusa, choosing instead to watch her reflection inside the polished bronze of his shield.",
+      "author": "Greek Mythology",
+      "source": "Perseus and the Gorgon",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-14",
+      "text": "Every time a hero sliced off one head of the Hydra, two more hissed back in its place until fire sealed the necks.",
+      "author": "Greek Mythology",
+      "source": "The Labors of Heracles",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-15",
+      "text": "Loki was welcome at every feast in Asgard until his jokes crossed the thin line between mischief and ruin.",
+      "author": "Norse Edda",
+      "source": "Lokasenna",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-16",
+      "text": "Orpheus played his lyre so sweetly that even the stones wept, yet one backward glance undid his entire journey.",
+      "author": "Ovid",
+      "source": "Metamorphoses",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-17",
+      "text": "The Phoenix builds a fragrant nest of cinnamon and myrrh, bursts into bright flame, and rises renewed from its own ashes.",
+      "author": "Classical Lore",
+      "source": "Bestiary of Antiquity",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-18",
+      "text": "King Arthur drew the gleaming sword from the anvil not by bulging muscle, but because the blade recognized its rightful hand.",
+      "author": "Arthurian Legend",
+      "source": "Le Morte d'Arthur",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-19",
+      "text": "Atalanta could outrun any suitor in Greece until three rolling golden apples tempted her to pause just long enough to lose.",
+      "author": "Greek Mythology",
+      "source": "Atalanta's Race",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-20",
+      "text": "In Celtic folklore, stepping into a ring of toadstools at dusk might invite you to dance for a night while a hundred years slip past.",
+      "author": "Celtic Folklore",
+      "source": "Fairy Rings",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-21",
+      "text": "Kitsune foxes grow a new tail every century, gaining sharper magic and a finer sense of irony with every passing age.",
+      "author": "Japanese Folklore",
+      "source": "Yokai Chronicles",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-22",
+      "text": "A dragon sleeps upon a mountain of stolen coins not to spend them, but simply because it enjoys the sound of gold clinking.",
+      "author": "Northern Folklore",
+      "source": "Dragon Lore",
+      "difficulty": "long"
+    },
+    {
+      "id": "myth-23",
+      "text": "Even mighty Achilles carried one unguarded heel, reminding every boastful champion that armor never covers everything.",
+      "author": "Homer",
+      "source": "The Iliad",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-24",
+      "text": "Alexander solved the tangled Gordian Knot not by patient untying, but with a single decisive sweep of his iron blade.",
+      "author": "Plutarch",
+      "source": "Life of Alexander",
+      "difficulty": "standard"
+    },
+    {
+      "id": "myth-25",
+      "text": "The Oracle at Delphi always answered in riddles so that whichever way fate turned, the prophecy was never technically wrong.",
+      "author": "Classical Lore",
+      "source": "Delphic Maxims",
+      "difficulty": "long"
+    }
+  ]
+}

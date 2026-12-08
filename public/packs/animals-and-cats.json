@@ -1,0 +1,177 @@
+{
+  "id": "animals-and-cats",
+  "title": "Cats, Dogs & Creature Comforts",
+  "description": "Sharp observations on our furry, feathered, and thoroughly judgmental companions.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "pet-01",
+      "text": "In ancient times cats were worshipped as gods; they have not forgotten this.",
+      "author": "Terry Pratchett",
+      "source": "The Unadulterated Cat",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-02",
+      "text": "If man could be crossed with the cat it would improve the man, but it would deteriorate the cat.",
+      "author": "Mark Twain",
+      "source": "Notebook, 1894",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-03",
+      "text": "Dogs look up to us. Cats look down on us. Pigs treat us as equals.",
+      "author": "Winston Churchill",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-04",
+      "text": "What greater gift than the love of a cat?",
+      "author": "Charles Dickens",
+      "source": "Personal Letters",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-05",
+      "text": "Time spent with cats is never wasted.",
+      "author": "Sigmund Freud",
+      "source": "Attributed",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-06",
+      "text": "Until one has loved an animal, a part of one's soul remains unawakened.",
+      "author": "Anatole France",
+      "source": "Literary Reflections",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-07",
+      "text": "A dog will teach you unconditional love. If you can have that in your life, things won't be too bad.",
+      "author": "Robert Wagner",
+      "source": "Memoir",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-08",
+      "text": "Dogs have owners. Cats have staff.",
+      "author": "Folk Saying",
+      "source": "Feline Law",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-09",
+      "text": "If you pick up a starving dog and make him prosperous, he will not bite you. This is the principal difference between a dog and a man.",
+      "author": "Mark Twain",
+      "source": "Pudd'nhead Wilson",
+      "difficulty": "long"
+    },
+    {
+      "id": "pet-10",
+      "text": "Cats are connoisseurs of comfort.",
+      "author": "James Herriot",
+      "source": "Cat Stories",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-11",
+      "text": "One cat just leads to another.",
+      "author": "Ernest Hemingway",
+      "source": "Key West Letters",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-12",
+      "text": "The average dog is a nicer person than the average person.",
+      "author": "Andy Rooney",
+      "source": "60 Minutes Essays",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-13",
+      "text": "No matter how little money and how few possessions you own, having a dog makes you rich.",
+      "author": "Louis Sabin",
+      "source": "Dog Lore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-14",
+      "text": "Way down deep, we're all motivated by the same urges. Cats have the courage to live by them.",
+      "author": "Jim Davis",
+      "source": "Garfield",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-15",
+      "text": "A cat has absolute emotional honesty: human beings, for one reason or another, may hide their feelings, but a cat does not.",
+      "author": "Ernest Hemingway",
+      "source": "Letters",
+      "difficulty": "long"
+    },
+    {
+      "id": "pet-16",
+      "text": "Everything I know I learned from dogs.",
+      "author": "Nora Roberts",
+      "source": "The Search",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-17",
+      "text": "Happiness is a warm puppy.",
+      "author": "Charles M. Schulz",
+      "source": "Peanuts",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-18",
+      "text": "The greatness of a nation and its moral progress can be judged by the way its animals are treated.",
+      "author": "Mahatma Gandhi",
+      "source": "Moral Basis of Vegetarianism",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-19",
+      "text": "I have studied many philosophers and many cats. The wisdom of cats is infinitely superior.",
+      "author": "Hippolyte Taine",
+      "source": "French Literary Criticism",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-20",
+      "text": "When a man's best friend is his dog, that dog has a problem.",
+      "author": "Edward Abbey",
+      "source": "A Voice Crying in the Wilderness",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pet-21",
+      "text": "A kitten is in the animal world what a rosebud is in the garden.",
+      "author": "Robert Southey",
+      "source": "The Doctor",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-22",
+      "text": "You can say any foolish thing to a dog, and the dog will give you a look that says: My word, you're right!",
+      "author": "Dave Barry",
+      "source": "Humor Columns",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pet-23",
+      "text": "If animals could speak, the dog would be a blundering outspoken fellow; but the cat would have the rare grace of never saying a word too much.",
+      "author": "Mark Twain",
+      "source": "Following the Equator",
+      "difficulty": "long"
+    },
+    {
+      "id": "pet-24",
+      "text": "Never try to outstubborn a cat.",
+      "author": "Robert A. Heinlein",
+      "source": "Time Enough for Love",
+      "difficulty": "quick"
+    }
+  ]
+}

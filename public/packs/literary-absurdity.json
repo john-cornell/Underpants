@@ -1,0 +1,184 @@
+{
+  "id": "literary-absurdity",
+  "title": "Humorous Short Paragraphs",
+  "description": "Longer comedic passages and multi-sentence musings for a proper puzzle workout.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "adams-01",
+      "text": "In the beginning the Universe was created. This has made a lot of people very angry and been widely regarded as a bad move.",
+      "author": "Douglas Adams",
+      "source": "The Restaurant at the End of the Universe",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-02",
+      "text": "There is a theory which states that if ever anyone discovers exactly what the Universe is for and why it is here, it will instantly disappear and be replaced by something even more bizarre and inexplicable. There is another theory which states that this has already happened.",
+      "author": "Douglas Adams",
+      "source": "The Restaurant at the End of the Universe",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-03",
+      "text": "A common mistake that people make when trying to design something completely foolproof is to underestimate the ingenuity of complete fools.",
+      "author": "Douglas Adams",
+      "source": "Mostly Harmless",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-04",
+      "text": "I love deadlines. I love the whooshing noise they make as they go by.",
+      "author": "Douglas Adams",
+      "source": "The Salmon of Doubt",
+      "difficulty": "standard"
+    },
+    {
+      "id": "adams-05",
+      "text": "The first ten million years were the worst, and the second ten million years, they were the worst too. The third ten million I didn't enjoy at all. After that I went into a bit of a decline.",
+      "author": "Douglas Adams",
+      "source": "The Hitchhiker's Guide to the Galaxy",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-06",
+      "text": "There is an art, it says, or rather, a knack to flying. The knack lies in learning how to throw yourself at the ground and miss.",
+      "author": "Douglas Adams",
+      "source": "Life, the Universe and Everything",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-07",
+      "text": "Time is an illusion. Lunchtime doubly so.",
+      "author": "Douglas Adams",
+      "source": "The Hitchhiker's Guide to the Galaxy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "pratchett-01",
+      "text": "The trouble with having an open mind, of course, is that people will insist on coming along and trying to put things in it.",
+      "author": "Terry Pratchett",
+      "source": "Diggers",
+      "difficulty": "long"
+    },
+    {
+      "id": "pratchett-02",
+      "text": "Light thinks it travels faster than anything else, but it is wrong. No matter how fast light travels, it finds the dark has always got there first, and is waiting for it.",
+      "author": "Terry Pratchett",
+      "source": "Reaper Man",
+      "difficulty": "long"
+    },
+    {
+      "id": "pratchett-03",
+      "text": "Wisdom comes from experience. Experience is often a result of lack of wisdom.",
+      "author": "Terry Pratchett",
+      "source": "A Hat Full of Sky",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pratchett-04",
+      "text": "Multiple exclamation marks, he went on, shaking his head, are a sure sign of a diseased mind.",
+      "author": "Terry Pratchett",
+      "source": "Eric",
+      "difficulty": "standard"
+    },
+    {
+      "id": "jerome-01",
+      "text": "I like work: it fascinates me. I can sit and look at it for hours. I love to keep it by me: the idea of getting rid of it nearly breaks my heart.",
+      "author": "Jerome K. Jerome",
+      "source": "Three Men in a Boat",
+      "difficulty": "long"
+    },
+    {
+      "id": "jerome-02",
+      "text": "We are creatures of convention. We lay down our lives for the sake of other people's opinions of us, which are generally worthless.",
+      "author": "Jerome K. Jerome",
+      "source": "Three Men in a Boat",
+      "difficulty": "long"
+    },
+    {
+      "id": "vonnegut-01",
+      "text": "I tell you, we are here on Earth to fart around, and don't let anybody tell you different.",
+      "author": "Kurt Vonnegut",
+      "source": "A Man Without a Country",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pratchett-05",
+      "text": "Build a man a fire, and he'll be warm for a day. Set a man on fire, and he'll be warm for the rest of his life.",
+      "author": "Terry Pratchett",
+      "source": "Jingo",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pratchett-06",
+      "text": "It is well known that a vital ingredient of success is not knowing that what you're attempting can't be done.",
+      "author": "Terry Pratchett",
+      "source": "Equal Rites",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pratchett-07",
+      "text": "The pen is mightier than the sword if the sword is very short, and the pen is very sharp.",
+      "author": "Terry Pratchett",
+      "source": "The Light Fantastic",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pratchett-08",
+      "text": "The presence of those seeking the truth is infinitely to be preferred to the presence of those who think they've found it.",
+      "author": "Terry Pratchett",
+      "source": "Monstrous Regiment",
+      "difficulty": "long"
+    },
+    {
+      "id": "adams-08",
+      "text": "For a moment, nothing happened. Then, after a second or so, nothing continued to happen.",
+      "author": "Douglas Adams",
+      "source": "The Hitchhiker's Guide to the Galaxy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "adams-09",
+      "text": "The ships hung in the sky in much the same way that bricks don't.",
+      "author": "Douglas Adams",
+      "source": "The Hitchhiker's Guide to the Galaxy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "adams-10",
+      "text": "I may not have gone where I intended to go, but I think I have ended up where I needed to be.",
+      "author": "Douglas Adams",
+      "source": "The Long Dark Tea-Time of the Soul",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wodehouse-01",
+      "text": "It is never difficult to distinguish between a Scotsman with a grievance and a ray of sunshine.",
+      "author": "P.G. Wodehouse",
+      "source": "Blandings Castle",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wodehouse-02",
+      "text": "He spoke with a certain what-is-it in his voice, and I could see that, if not actually disgruntled, he was far from being gruntled.",
+      "author": "P.G. Wodehouse",
+      "source": "The Code of the Woosters",
+      "difficulty": "long"
+    },
+    {
+      "id": "wodehouse-03",
+      "text": "I always advise people never to give advice.",
+      "author": "P.G. Wodehouse",
+      "source": "The Man Upstairs",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vonnegut-02",
+      "text": "True terror is to wake up one morning and discover that your high school class is running the country.",
+      "author": "Kurt Vonnegut",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    }
+  ]
+}

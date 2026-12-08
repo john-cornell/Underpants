@@ -1,0 +1,184 @@
+{
+  "id": "philosophy-and-stoics",
+  "title": "Philosophers, Stoics & Rebels",
+  "description": "Timeless aphorisms, stoic grit, and razor-edged reflections on living well.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "aurelius-01",
+      "text": "You have power over your mind, not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aurelius-02",
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aurelius-03",
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aurelius-04",
+      "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "seneca-01",
+      "text": "We suffer more often in imagination than in reality.",
+      "author": "Seneca",
+      "source": "Letters from a Stoic",
+      "difficulty": "quick"
+    },
+    {
+      "id": "seneca-02",
+      "text": "Luck is what happens when preparation meets opportunity.",
+      "author": "Seneca",
+      "source": "Stoic Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "seneca-03",
+      "text": "It is not that we have a short time to live, but that we waste a lot of it. Life is long enough if it were all well invested.",
+      "author": "Seneca",
+      "source": "On the Shortness of Life",
+      "difficulty": "long"
+    },
+    {
+      "id": "epictetus-01",
+      "text": "It is not what happens to you, but how you react to it that matters.",
+      "author": "Epictetus",
+      "source": "Enchiridion",
+      "difficulty": "quick"
+    },
+    {
+      "id": "epictetus-02",
+      "text": "We have two ears and one mouth so that we can listen twice as much as we speak.",
+      "author": "Epictetus",
+      "source": "Fragments",
+      "difficulty": "standard"
+    },
+    {
+      "id": "socrates-01",
+      "text": "The only true wisdom is in knowing you know nothing.",
+      "author": "Socrates",
+      "source": "Plato's Apology",
+      "difficulty": "quick"
+    },
+    {
+      "id": "diogenes-01",
+      "text": "In a rich man's house there is no place to spit but his face.",
+      "author": "Diogenes of Sinope",
+      "source": "Lives of the Eminent Philosophers",
+      "difficulty": "quick"
+    },
+    {
+      "id": "diogenes-02",
+      "text": "Stand a little out of my sunshine.",
+      "author": "Diogenes of Sinope",
+      "source": "Reply to Alexander the Great",
+      "difficulty": "quick"
+    },
+    {
+      "id": "russell-01",
+      "text": "The whole problem with the world is that fools and fanatics are always so certain of themselves, and wiser people so full of doubts.",
+      "author": "Bertrand Russell",
+      "source": "The Triumph of Stupidity, 1933",
+      "difficulty": "long"
+    },
+    {
+      "id": "russell-02",
+      "text": "Time you enjoy wasting is not wasted time.",
+      "author": "Bertrand Russell",
+      "source": "Attributed Essay",
+      "difficulty": "quick"
+    },
+    {
+      "id": "voltaire-01",
+      "text": "Common sense is not so common.",
+      "author": "Voltaire",
+      "source": "Philosophical Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "voltaire-02",
+      "text": "Doubt is not a pleasant condition, but certainty is absurd.",
+      "author": "Voltaire",
+      "source": "Letter to Frederick the Great",
+      "difficulty": "quick"
+    },
+    {
+      "id": "voltaire-03",
+      "text": "Judge a man by his questions rather than by his answers.",
+      "author": "Voltaire",
+      "source": "Maxims",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nietzsche-01",
+      "text": "He who fights with monsters should look to it that he himself does not become a monster. And if you gaze long into an abyss, the abyss also gazes into you.",
+      "author": "Friedrich Nietzsche",
+      "source": "Beyond Good and Evil",
+      "difficulty": "long"
+    },
+    {
+      "id": "nietzsche-02",
+      "text": "Without music, life would be a mistake.",
+      "author": "Friedrich Nietzsche",
+      "source": "Twilight of the Idols",
+      "difficulty": "quick"
+    },
+    {
+      "id": "camus-01",
+      "text": "In the midst of winter, I found there was, within me, an invincible summer.",
+      "author": "Albert Camus",
+      "source": "Return to Tipasa",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pascal-01",
+      "text": "All of humanity's problems stem from man's inability to sit quietly in a room alone.",
+      "author": "Blaise Pascal",
+      "source": "Pensees",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pascal-02",
+      "text": "I have made this letter longer than usual because I have not had time to make it shorter.",
+      "author": "Blaise Pascal",
+      "source": "Provincial Letters, 1657",
+      "difficulty": "standard"
+    },
+    {
+      "id": "montaigne-01",
+      "text": "My life has been full of terrible misfortunes, most of which never happened.",
+      "author": "Michel de Montaigne",
+      "source": "Essays",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aristotle-01",
+      "text": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+      "author": "Aristotle",
+      "source": "Nicomachean Ethics (Paraphrase)",
+      "difficulty": "standard"
+    },
+    {
+      "id": "laotzu-01",
+      "text": "A journey of a thousand miles begins with a single step.",
+      "author": "Lao Tzu",
+      "source": "Tao Te Ching",
+      "difficulty": "quick"
+    }
+  ]
+}

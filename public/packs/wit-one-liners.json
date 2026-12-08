@@ -1,0 +1,219 @@
+{
+  "id": "wit-one-liners",
+  "title": "Razor-Sharp One-Liners",
+  "description": "Quick, punchy zingers from history's sharpest tongues.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "wilde-01",
+      "text": "I can resist everything except temptation.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wilde-02",
+      "text": "We are all in the gutter, but some of us are looking at the stars.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wilde-03",
+      "text": "A cynic is a man who knows the price of everything and the value of nothing.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wilde-04",
+      "text": "Experience is simply the name we give our mistakes.",
+      "author": "Oscar Wilde",
+      "source": "The Picture of Dorian Gray",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wilde-05",
+      "text": "The public is wonderfully tolerant. It can forgive everything except genius.",
+      "author": "Oscar Wilde",
+      "source": "The Critic as Artist",
+      "difficulty": "standard"
+    },
+    {
+      "id": "twain-01",
+      "text": "Always tell the truth. That way, you don't have to remember anything.",
+      "author": "Mark Twain",
+      "source": "Notebook, 1894",
+      "difficulty": "standard"
+    },
+    {
+      "id": "twain-02",
+      "text": "Reader, suppose you were an idiot. And suppose you were a member of Congress. But I repeat myself.",
+      "author": "Mark Twain",
+      "source": "Autobiography & Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "twain-03",
+      "text": "Man is the only animal that blushes, or needs to.",
+      "author": "Mark Twain",
+      "source": "Following the Equator",
+      "difficulty": "quick"
+    },
+    {
+      "id": "twain-04",
+      "text": "The reports of my death are greatly exaggerated.",
+      "author": "Mark Twain",
+      "source": "Cable to the Associated Press",
+      "difficulty": "quick"
+    },
+    {
+      "id": "parker-01",
+      "text": "The first thing I do in the morning is brush my teeth and sharpen my tongue.",
+      "author": "Dorothy Parker",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "parker-02",
+      "text": "This is not a novel to be tossed aside lightly. It should be thrown with great force.",
+      "author": "Dorothy Parker",
+      "source": "The New Yorker Book Review",
+      "difficulty": "standard"
+    },
+    {
+      "id": "parker-03",
+      "text": "You can lead a horticulture, but you can't make her think.",
+      "author": "Dorothy Parker",
+      "source": "Algonquin Round Table",
+      "difficulty": "quick"
+    },
+    {
+      "id": "marx-01",
+      "text": "I refuse to join any club that would have me as a member.",
+      "author": "Groucho Marx",
+      "source": "Resignation Telegram",
+      "difficulty": "quick"
+    },
+    {
+      "id": "marx-02",
+      "text": "Outside of a dog, a book is man's best friend. Inside of a dog, it's too dark to read.",
+      "author": "Groucho Marx",
+      "source": "Classic Vaudeville Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "marx-03",
+      "text": "I have had a perfectly wonderful evening, but this wasn't it.",
+      "author": "Groucho Marx",
+      "source": "Stand-up & Stage",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wright-01",
+      "text": "Everywhere is walking distance if you have the time.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wright-02",
+      "text": "If at first you don't succeed, then skydiving definitely isn't for you.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wright-03",
+      "text": "I put instant coffee in a microwave oven and almost went back in time.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wright-04",
+      "text": "If everything seems to be going well, you have obviously overlooked something.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wright-05",
+      "text": "I intend to live forever. So far, so good.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wilde-06",
+      "text": "Some cause happiness wherever they go; others whenever they go.",
+      "author": "Oscar Wilde",
+      "source": "Attributed Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wilde-07",
+      "text": "Work is the curse of the drinking classes.",
+      "author": "Oscar Wilde",
+      "source": "Attributed Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "twain-05",
+      "text": "It is better to keep your mouth closed and let people think you are a fool than to open it and remove all doubt.",
+      "author": "Mark Twain",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "twain-06",
+      "text": "Golf is a good walk spoiled.",
+      "author": "Mark Twain",
+      "source": "Attributed Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "parker-04",
+      "text": "Brevity is the soul of lingerie, as the Petticoat said to the Chemise.",
+      "author": "Dorothy Parker",
+      "source": "Vogue Caption",
+      "difficulty": "standard"
+    },
+    {
+      "id": "marx-04",
+      "text": "Those are my principles, and if you don't like them, well, I have others.",
+      "author": "Groucho Marx",
+      "source": "Classic Vaudeville Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "marx-05",
+      "text": "I find television very educating. Every time somebody turns on the set, I go into the other room and read a book.",
+      "author": "Groucho Marx",
+      "source": "Classic Vaudeville Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wright-06",
+      "text": "A clear conscience is usually the sign of a bad memory.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wright-07",
+      "text": "Borrow money from pessimists, because they don't expect it back.",
+      "author": "Steven Wright",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "hedberg-01",
+      "text": "An escalator can never break: it can only become stairs.",
+      "author": "Mitch Hedberg",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    }
+  ]
+}

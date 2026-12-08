@@ -1,0 +1,184 @@
+{
+  "id": "victorian-salon-wit",
+  "title": "Victorian Salon & Epigrams",
+  "description": "Sharp parlor wit, dry epigrams, and polite devastation from the 18th and 19th centuries.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "vic-01",
+      "text": "Be yourself; everyone else is already taken.",
+      "author": "Oscar Wilde",
+      "source": "Attributed Epigram",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-02",
+      "text": "To lose one parent may be regarded as a misfortune; to lose both looks like carelessness.",
+      "author": "Oscar Wilde",
+      "source": "The Importance of Being Earnest",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-03",
+      "text": "The truth is rarely pure and never simple.",
+      "author": "Oscar Wilde",
+      "source": "The Importance of Being Earnest",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-04",
+      "text": "I never travel without my diary. One should always have something sensational to read in the train.",
+      "author": "Oscar Wilde",
+      "source": "The Importance of Being Earnest",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-05",
+      "text": "A little sincerity is a dangerous thing, and a great deal of it is absolutely fatal.",
+      "author": "Oscar Wilde",
+      "source": "The Critic as Artist",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-06",
+      "text": "Clothes make the man. Naked people have little or no influence on society.",
+      "author": "Mark Twain",
+      "source": "More Maxims of Mark",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-07",
+      "text": "Classic: a book which people praise and don't read.",
+      "author": "Mark Twain",
+      "source": "Following the Equator",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-08",
+      "text": "Get your facts first, then you can distort them as you please.",
+      "author": "Mark Twain",
+      "source": "Interview with Rudyard Kipling",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-09",
+      "text": "Never put off till tomorrow what may be done day after tomorrow just as well.",
+      "author": "Mark Twain",
+      "source": "Sketches",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-10",
+      "text": "It is better to deserve honors and not have them than to have them and not deserve them.",
+      "author": "Mark Twain",
+      "source": "Notebook",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-11",
+      "text": "Hypocrisy is the homage vice pays to virtue.",
+      "author": "Francois de La Rochefoucauld",
+      "source": "Maxims",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-12",
+      "text": "We all have strength enough to endure the misfortunes of others.",
+      "author": "Francois de La Rochefoucauld",
+      "source": "Maxims",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-13",
+      "text": "We promise according to our hopes, and perform according to our fears.",
+      "author": "Francois de La Rochefoucauld",
+      "source": "Maxims",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-14",
+      "text": "Falsehood flies, and the truth comes limping after it.",
+      "author": "Jonathan Swift",
+      "source": "The Examiner, 1710",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-15",
+      "text": "May you live every day of your life.",
+      "author": "Jonathan Swift",
+      "source": "Polite Conversation",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-16",
+      "text": "Vision is the art of seeing what is invisible to others.",
+      "author": "Jonathan Swift",
+      "source": "Thoughts on Various Subjects",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-17",
+      "text": "Curiosity is one of the permanent and certain characteristics of a vigorous intellect.",
+      "author": "Samuel Johnson",
+      "source": "The Rambler",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-18",
+      "text": "Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.",
+      "author": "Samuel Johnson",
+      "source": "Rasselas",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-19",
+      "text": "The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.",
+      "author": "Jane Austen",
+      "source": "Northanger Abbey",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-20",
+      "text": "Angry people are not always wise.",
+      "author": "Jane Austen",
+      "source": "Pride and Prejudice",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-21",
+      "text": "There is no charm equal to tenderness of heart.",
+      "author": "Jane Austen",
+      "source": "Emma",
+      "difficulty": "quick"
+    },
+    {
+      "id": "vic-22",
+      "text": "An adventure is only an inconvenience rightly considered. An inconvenience is only an adventure wrongly considered.",
+      "author": "G.K. Chesterton",
+      "source": "All Things Considered",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-23",
+      "text": "Fallacies do not cease to be fallacies because they become fashions.",
+      "author": "G.K. Chesterton",
+      "source": "Illustrated London News",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-24",
+      "text": "Early to bed and early to rise makes a man healthy, wealthy, and wise.",
+      "author": "Benjamin Franklin",
+      "source": "Poor Richard's Almanack",
+      "difficulty": "standard"
+    },
+    {
+      "id": "vic-25",
+      "text": "By failing to prepare, you are preparing to fail.",
+      "author": "Benjamin Franklin",
+      "source": "Attributed Maxim",
+      "difficulty": "quick"
+    }
+  ]
+}

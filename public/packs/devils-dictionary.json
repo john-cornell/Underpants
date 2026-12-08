@@ -1,0 +1,184 @@
+{
+  "id": "devils-dictionary",
+  "title": "The Devil's Dictionary",
+  "description": "Razor-dry satirical definitions from Ambrose Bierce's 1906 classic.",
+  "author": "Ambrose Bierce",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "bierce-01",
+      "text": "Bore: A person who talks when you wish him to listen.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-02",
+      "text": "Egotist: A person of low taste, more interested in himself than in me.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-03",
+      "text": "Happiness: An agreeable sensation arising from contemplating the misery of another.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-04",
+      "text": "Selfish: Devoid of consideration for the selfishness of others.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-05",
+      "text": "Friendship: A ship big enough to carry two in fair weather, but only one in foul.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-06",
+      "text": "Fidelity: A virtue peculiar to those who are about to be betrayed.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-07",
+      "text": "Patience: A minor form of despair, disguised as a virtue.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-08",
+      "text": "Corporation: An ingenious device for obtaining individual profit without individual responsibility.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-09",
+      "text": "Amnesty: The state's magnanimity to those offenders whom it would be too expensive to punish.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-10",
+      "text": "Positive: Mistaken at the top of one's voice.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-11",
+      "text": "Politician: An eel in the fundamental mud upon which the superstructure of organized society is reared. When he wriggles he persuades the kingdom that it is shaking.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "long"
+    },
+    {
+      "id": "bierce-12",
+      "text": "Consulting Architect: One who knows what you want to do and tells you how to do it in a way that will cost twice as much.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "long"
+    },
+    {
+      "id": "bierce-13",
+      "text": "Acquaintance: A person whom we know well enough to borrow from, but not well enough to lend to.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-14",
+      "text": "Admiration: Our polite recognition of another's resemblance to ourselves.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-15",
+      "text": "Alone: In bad company.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-16",
+      "text": "Applause: The echo of a platitude.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-17",
+      "text": "Brain: An apparatus with which we think we think.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-18",
+      "text": "Calamity: A more than commonly plain and unmistakable reminder that the affairs of this life are not of our own ordering.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "long"
+    },
+    {
+      "id": "bierce-19",
+      "text": "Conservative: A statesman who is enamored of existing evils, as distinguished from the liberal, who wishes to replace them with others.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "long"
+    },
+    {
+      "id": "bierce-20",
+      "text": "Cynic: A blackguard whose faulty vision sees things as they are, not as they ought to be.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-21",
+      "text": "Diplomacy: The patriotic art of lying for one's country.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "quick"
+    },
+    {
+      "id": "bierce-22",
+      "text": "Education: That which discloses to the wise and disguises from the foolish their lack of understanding.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-23",
+      "text": "Future: That period of time in which our affairs prosper, our friends are true, and our happiness is assured.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bierce-24",
+      "text": "History: An account mostly false, of events mostly unimportant, which are brought about by rulers mostly knaves, and soldiers mostly fools.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "long"
+    },
+    {
+      "id": "bierce-25",
+      "text": "Ocean: A body of water occupying about two-thirds of a world made for man, who has no gills.",
+      "author": "Ambrose Bierce",
+      "source": "The Devil's Dictionary",
+      "difficulty": "standard"
+    }
+  ]
+}

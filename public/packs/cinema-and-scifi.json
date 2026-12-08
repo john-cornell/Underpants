@@ -1,0 +1,184 @@
+{
+  "id": "cinema-and-scifi",
+  "title": "Cinema, Sci-Fi & Iconic Lines",
+  "description": "Unforgettable dialogue and speculative fiction gems from screen and page.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "dune-01",
+      "text": "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration.",
+      "author": "Frank Herbert",
+      "source": "Dune",
+      "difficulty": "standard"
+    },
+    {
+      "id": "dune-02",
+      "text": "The mystery of life isn't a problem to solve, but a reality to experience.",
+      "author": "Frank Herbert",
+      "source": "Dune",
+      "difficulty": "standard"
+    },
+    {
+      "id": "leguin-01",
+      "text": "To learn which questions are unanswerable, and not answer them: this skill is most needful in times of stress and darkness.",
+      "author": "Ursula K. Le Guin",
+      "source": "The Left Hand of Darkness",
+      "difficulty": "long"
+    },
+    {
+      "id": "leguin-02",
+      "text": "Light is the left hand of darkness and darkness the right hand of light.",
+      "author": "Ursula K. Le Guin",
+      "source": "The Left Hand of Darkness",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bradbury-01",
+      "text": "You don't have to burn books to destroy a culture. Just get people to stop reading them.",
+      "author": "Ray Bradbury",
+      "source": "Interviews on Fahrenheit 451",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pkd-01",
+      "text": "Reality is that which, when you stop believing in it, doesn't go away.",
+      "author": "Philip K. Dick",
+      "source": "I Hope I Shall Arrive Soon",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bride-01",
+      "text": "You keep using that word. I do not think it means what you think it means.",
+      "author": "William Goldman",
+      "source": "The Princess Bride",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bride-02",
+      "text": "Hello. My name is Inigo Montoya. You killed my father. Prepare to die.",
+      "author": "William Goldman",
+      "source": "The Princess Bride",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bride-03",
+      "text": "Never go in against a Sicilian when death is on the line!",
+      "author": "William Goldman",
+      "source": "The Princess Bride",
+      "difficulty": "quick"
+    },
+    {
+      "id": "python-01",
+      "text": "Listen: strange women lying in ponds distributing swords is no basis for a system of government.",
+      "author": "Monty Python",
+      "source": "Monty Python and the Holy Grail",
+      "difficulty": "standard"
+    },
+    {
+      "id": "python-02",
+      "text": "Nobody expects the Spanish Inquisition! Our chief weapon is surprise, surprise and fear.",
+      "author": "Monty Python",
+      "source": "Monty Python's Flying Circus",
+      "difficulty": "standard"
+    },
+    {
+      "id": "jurassic-01",
+      "text": "Your scientists were so preoccupied with whether or not they could, they didn't stop to think if they should.",
+      "author": "Michael Crichton & David Koepp",
+      "source": "Jurassic Park",
+      "difficulty": "standard"
+    },
+    {
+      "id": "casablanca-01",
+      "text": "Of all the gin joints in all the towns in all the world, she walks into mine.",
+      "author": "Julius & Philip Epstein",
+      "source": "Casablanca",
+      "difficulty": "standard"
+    },
+    {
+      "id": "casablanca-02",
+      "text": "Louis, I think this is the beginning of a beautiful friendship.",
+      "author": "Julius & Philip Epstein",
+      "source": "Casablanca",
+      "difficulty": "quick"
+    },
+    {
+      "id": "startrek-01",
+      "text": "It is possible to commit no mistakes and still lose. That is not a weakness; that is life.",
+      "author": "Captain Jean-Luc Picard",
+      "source": "Star Trek: The Next Generation",
+      "difficulty": "standard"
+    },
+    {
+      "id": "startrek-02",
+      "text": "Logic is the beginning of wisdom, not the end.",
+      "author": "Spock",
+      "source": "Star Trek VI: The Undiscovered Country",
+      "difficulty": "quick"
+    },
+    {
+      "id": "matrix-01",
+      "text": "There is a difference between knowing the path and walking the path.",
+      "author": "Morpheus",
+      "source": "The Matrix",
+      "difficulty": "standard"
+    },
+    {
+      "id": "bladerunner-01",
+      "text": "All those moments will be lost in time, like tears in rain.",
+      "author": "Rutger Hauer & David Peoples",
+      "source": "Blade Runner",
+      "difficulty": "quick"
+    },
+    {
+      "id": "lotr-01",
+      "text": "All we have to decide is what to do with the time that is given us.",
+      "author": "J.R.R. Tolkien",
+      "source": "The Fellowship of the Ring",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lotr-02",
+      "text": "Not all those who wander are lost. The old that is strong does not wither.",
+      "author": "J.R.R. Tolkien",
+      "source": "The Fellowship of the Ring",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lotr-03",
+      "text": "A wizard is never late, nor is he early. He arrives precisely when he means to.",
+      "author": "J.R.R. Tolkien",
+      "source": "The Fellowship of the Ring",
+      "difficulty": "standard"
+    },
+    {
+      "id": "apollo-01",
+      "text": "I don't care what anything was designed to do, I care about what it can do.",
+      "author": "Gene Kranz",
+      "source": "Apollo 13",
+      "difficulty": "standard"
+    },
+    {
+      "id": "airplane-01",
+      "text": "Surely you can't be serious. I am serious, and don't call me Shirley.",
+      "author": "Jim Abrahams & David Zucker",
+      "source": "Airplane!",
+      "difficulty": "standard"
+    },
+    {
+      "id": "shawshank-01",
+      "text": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "author": "Stephen King & Frank Darabont",
+      "source": "The Shawshank Redemption",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spaceodyssey-01",
+      "text": "I am sorry, Dave. I am afraid I can't do that.",
+      "author": "Arthur C. Clarke & Stanley Kubrick",
+      "source": "2001: A Space Odyssey",
+      "difficulty": "quick"
+    }
+  ]
+}

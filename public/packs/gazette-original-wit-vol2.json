@@ -1,0 +1,184 @@
+{
+  "id": "gazette-original-wit-vol2",
+  "title": "The Gazette's Original Snark Vol. II",
+  "description": "Twenty-five fresh original deadpan aphorisms and modern-life observations written exclusively for UNDERPANTS — impossible to guess from memory!",
+  "author": "UNDERPANTS Gazette Staff",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "gaz2-01",
+      "text": "Every household owns one mysterious drawer that contains three rubber bands, four dead batteries, and a key to a forgotten century.",
+      "author": "Gazette Domestic Desk",
+      "source": "Home Inventory",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz2-02",
+      "text": "A quick five-minute favor requested on a Friday afternoon is statistically guaranteed to ruin your entire weekend.",
+      "author": "Gazette Office Desk",
+      "source": "Friday Edition",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-03",
+      "text": "The moment you throw away an obsolete cable, a dusty appliance will emerge from hiding and demand that exact plug.",
+      "author": "Gazette Tech Column",
+      "source": "Laws of Clutter",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-04",
+      "text": "Nothing tests human patience faster than watching someone slowly type a web address into a search bar.",
+      "author": "Gazette Modern Manners",
+      "source": "Screen Etiquette",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-05",
+      "text": "My fitness tracker congratulated me for reaching my daily step goal while I was frantically pacing to locate my lost glasses.",
+      "author": "Gazette Health Desk",
+      "source": "Cardio Notes",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz2-06",
+      "text": "An umbrella only guarantees sunshine on the exact days you remember to carry it everywhere.",
+      "author": "Gazette Weather Bureau",
+      "source": "Forecast Almanac",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-07",
+      "text": "The volume of a midnight snack wrapper increases by three hundred percent whenever anyone else in the house is asleep.",
+      "author": "Gazette Physics Desk",
+      "source": "Kitchen Acoustics",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-08",
+      "text": "No one walks with greater confidence than a person who just remembered why they entered a room.",
+      "author": "Gazette Psychology Desk",
+      "source": "Hallway Studies",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-09",
+      "text": "Self-checkout machines always sense fear and summon an attendant the instant you try to buy a single banana.",
+      "author": "Gazette Retail Desk",
+      "source": "Aisle Four Report",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-10",
+      "text": "The shortest distance between two points is a straight line, unless you are following someone carrying a heavy couch upstairs.",
+      "author": "Gazette Geometry Desk",
+      "source": "Moving Day Notes",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz2-11",
+      "text": "Every group project silently elects one hero, one ghost, and one philosopher who mostly sends thumbs-up reactions.",
+      "author": "Gazette Workplace Column",
+      "source": "Committee Studies",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-12",
+      "text": "A fresh notebook inspires grand literary ambitions until you ruin the first page with messy handwriting.",
+      "author": "Gazette Stationery Desk",
+      "source": "Ink & Paper",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-13",
+      "text": "The universal sign of adulthood is owning a favorite stove burner and feeling quietly betrayed when someone else uses it.",
+      "author": "Gazette Domestic Desk",
+      "source": "Culinary Territoriality",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-14",
+      "text": "Putting an item in a safe place is the most reliable method ever invented for never seeing it again.",
+      "author": "Gazette Archive Desk",
+      "source": "Lost & Found",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-15",
+      "text": "Two people waving goodbye and then accidentally walking in the exact same direction is a tragedy worse than Shakespeare.",
+      "author": "Gazette Society Page",
+      "source": "Sidewalk Drama",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-16",
+      "text": "Every restaurant menu looks twice as appetizing the second after the waiter walks away with your order.",
+      "author": "Gazette Dining Desk",
+      "source": "Table Regrets",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-17",
+      "text": "A houseplant survives years of neglect only to collapse dramatically the week you finally buy it fancy fertilizer.",
+      "author": "Gazette Garden Column",
+      "source": "Botanical Spite",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-18",
+      "text": "Whoever invented tiny stickers on individual apples clearly had a personal grudge against hungry people.",
+      "author": "Gazette Produce Desk",
+      "source": "Orchard Complaints",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-19",
+      "text": "No alarm clock on earth is half as effective as the sudden sound of a pet preparing to vomit on a rug.",
+      "author": "Gazette Morning Column",
+      "source": "Wake-Up Calls",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-20",
+      "text": "Reading the instructions is a solemn ritual performed only after the bookshelf has already been assembled backwards.",
+      "author": "Gazette Hardware Desk",
+      "source": "Flat-Pack Chronicles",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-21",
+      "text": "A password requirement demanding three symbols, a Roman numeral, and a blood oath merely guarantees I will click forgot password.",
+      "author": "Gazette Security Desk",
+      "source": "Login Blues",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz2-22",
+      "text": "The true measure of friendship is helping someone move apartments without quietly praying for a minor sprain.",
+      "author": "Gazette Society Page",
+      "source": "Civic Duty",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-23",
+      "text": "Any snack labeled family size is an open challenge that a single determined evening can easily defeat.",
+      "author": "Gazette Pantry Desk",
+      "source": "Serving Suggestions",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz2-24",
+      "text": "Your brain will happily forget an important birthday while preserving every word of a cereal jingle from twenty years ago.",
+      "author": "Gazette Memory Column",
+      "source": "Cognitive Quirks",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz2-25",
+      "text": "There is no deeper silence than a room full of adults trying to remember whether they turned off the oven before leaving.",
+      "author": "Gazette Travel Desk",
+      "source": "Highway Thoughts",
+      "difficulty": "standard"
+    }
+  ]
+}

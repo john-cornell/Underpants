@@ -1,0 +1,184 @@
+{
+  "id": "science-and-cosmos",
+  "title": "Science, Cosmos & Curious Minds",
+  "description": "Wonder, skepticism, and sharp observations from physicists, astronomers, and pioneers of discovery.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "sagan-01",
+      "text": "Somewhere, something incredible is waiting to be known.",
+      "author": "Carl Sagan",
+      "source": "Cosmos",
+      "difficulty": "quick"
+    },
+    {
+      "id": "sagan-02",
+      "text": "If you wish to make an apple pie from scratch, you must first invent the universe.",
+      "author": "Carl Sagan",
+      "source": "Cosmos",
+      "difficulty": "standard"
+    },
+    {
+      "id": "sagan-03",
+      "text": "Extraordinary claims require extraordinary evidence.",
+      "author": "Carl Sagan",
+      "source": "Broca's Brain",
+      "difficulty": "quick"
+    },
+    {
+      "id": "sagan-04",
+      "text": "The nitrogen in our DNA, the calcium in our teeth, the iron in our blood, and the carbon in our apple pies were made in the interiors of collapsing stars. We are made of starstuff.",
+      "author": "Carl Sagan",
+      "source": "Cosmos",
+      "difficulty": "long"
+    },
+    {
+      "id": "feynman-01",
+      "text": "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
+      "author": "Richard Feynman",
+      "source": "Caltech Commencement Address, 1974",
+      "difficulty": "standard"
+    },
+    {
+      "id": "feynman-02",
+      "text": "I would rather have questions that can't be answered than answers that can't be questioned.",
+      "author": "Richard Feynman",
+      "source": "Attributed Lectures",
+      "difficulty": "standard"
+    },
+    {
+      "id": "feynman-03",
+      "text": "Physics is like sex: sure, it may give some practical results, but that's not why we do it.",
+      "author": "Richard Feynman",
+      "source": "Lecture Remarks",
+      "difficulty": "standard"
+    },
+    {
+      "id": "feynman-04",
+      "text": "Study hard what interests you the most in the most undisciplined, irreverent, and original manner possible.",
+      "author": "Richard Feynman",
+      "source": "Personal Correspondence",
+      "difficulty": "standard"
+    },
+    {
+      "id": "einstein-01",
+      "text": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
+      "author": "Albert Einstein",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "einstein-02",
+      "text": "Everything should be made as simple as possible, but not simpler.",
+      "author": "Albert Einstein",
+      "source": "Paraphrased Lecture, 1933",
+      "difficulty": "quick"
+    },
+    {
+      "id": "einstein-03",
+      "text": "Imagination is more important than knowledge. Knowledge is limited. Imagination encircles the world.",
+      "author": "Albert Einstein",
+      "source": "Saturday Evening Post, 1929",
+      "difficulty": "standard"
+    },
+    {
+      "id": "curie-01",
+      "text": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+      "author": "Marie Curie",
+      "source": "Scientific Reflections",
+      "difficulty": "long"
+    },
+    {
+      "id": "asimov-01",
+      "text": "The most exciting phrase to hear in science, the one that heralds new discoveries, is not Eureka, but That's funny.",
+      "author": "Isaac Asimov",
+      "source": "Essays on Science",
+      "difficulty": "standard"
+    },
+    {
+      "id": "asimov-02",
+      "text": "The saddest aspect of life right now is that science gathers knowledge faster than society gathers wisdom.",
+      "author": "Isaac Asimov",
+      "source": "Book of Science and Nature Quotations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "clarke-01",
+      "text": "Any sufficiently advanced technology is indistinguishable from magic.",
+      "author": "Arthur C. Clarke",
+      "source": "Profiles of the Future",
+      "difficulty": "quick"
+    },
+    {
+      "id": "clarke-02",
+      "text": "Two possibilities exist: either we are alone in the Universe or we are not. Both are equally terrifying.",
+      "author": "Arthur C. Clarke",
+      "source": "Attributed Remarks",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lovelace-01",
+      "text": "The Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves.",
+      "author": "Ada Lovelace",
+      "source": "Notes on the Analytical Engine, 1843",
+      "difficulty": "standard"
+    },
+    {
+      "id": "darwin-01",
+      "text": "Ignorance more frequently begets confidence than does knowledge.",
+      "author": "Charles Darwin",
+      "source": "The Descent of Man",
+      "difficulty": "quick"
+    },
+    {
+      "id": "darwin-02",
+      "text": "A man who dares to waste one hour of time has not discovered the value of life.",
+      "author": "Charles Darwin",
+      "source": "Letter to Susan Darwin, 1836",
+      "difficulty": "standard"
+    },
+    {
+      "id": "turing-01",
+      "text": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+      "author": "Alan Turing",
+      "source": "Computing Machinery and Intelligence, 1950",
+      "difficulty": "standard"
+    },
+    {
+      "id": "turing-02",
+      "text": "Sometimes it is the people no one imagines anything of who do the things that no one can imagine.",
+      "author": "Alan Turing",
+      "source": "Biographical Tribute",
+      "difficulty": "standard"
+    },
+    {
+      "id": "tesla-01",
+      "text": "The present is theirs; the future, for which I really worked, is mine.",
+      "author": "Nikola Tesla",
+      "source": "Interview Remarks",
+      "difficulty": "standard"
+    },
+    {
+      "id": "tyson-01",
+      "text": "The universe is under no obligation to make sense to you.",
+      "author": "Neil deGrasse Tyson",
+      "source": "Astrophysics for People in a Hurry",
+      "difficulty": "quick"
+    },
+    {
+      "id": "galileo-01",
+      "text": "I do not feel obliged to believe that the same God who has endowed us with sense, reason, and intellect has intended us to forgo their use.",
+      "author": "Galileo Galilei",
+      "source": "Letter to Grand Duchess Christina",
+      "difficulty": "long"
+    },
+    {
+      "id": "newton-01",
+      "text": "If I have seen further it is by standing on the shoulders of giants.",
+      "author": "Isaac Newton",
+      "source": "Letter to Robert Hooke, 1675",
+      "difficulty": "quick"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "tech-and-programmers",
+  "title": "Programmers, Hackers & Murphy's Law",
+  "description": "Hard-won truths about software, debugging, complexity, and why nothing works on the first try.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "karlton-01",
+      "text": "There are only two hard things in Computer Science: cache invalidation and naming things.",
+      "author": "Phil Karlton",
+      "source": "Netscape Engineering Folklore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "knuth-01",
+      "text": "Premature optimization is the root of all evil.",
+      "author": "Donald Knuth",
+      "source": "The Art of Computer Programming",
+      "difficulty": "quick"
+    },
+    {
+      "id": "knuth-02",
+      "text": "Beware of bugs in the above code; I have only proved it correct, not tried it.",
+      "author": "Donald Knuth",
+      "source": "Notes on the van Emde Boas Construction, 1977",
+      "difficulty": "standard"
+    },
+    {
+      "id": "kernighan-01",
+      "text": "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.",
+      "author": "Brian Kernighan",
+      "source": "The Elements of Programming Style",
+      "difficulty": "long"
+    },
+    {
+      "id": "dijkstra-01",
+      "text": "Simplicity is prerequisite for reliability.",
+      "author": "Edsger W. Dijkstra",
+      "source": "EWD 498, 1975",
+      "difficulty": "quick"
+    },
+    {
+      "id": "dijkstra-02",
+      "text": "Program testing can be used to show the presence of bugs, but never to show their absence!",
+      "author": "Edsger W. Dijkstra",
+      "source": "Notes on Structured Programming",
+      "difficulty": "standard"
+    },
+    {
+      "id": "dijkstra-03",
+      "text": "Computer science is no more about computers than astronomy is about telescopes.",
+      "author": "Edsger W. Dijkstra",
+      "source": "Attributed Lecture",
+      "difficulty": "standard"
+    },
+    {
+      "id": "hopper-01",
+      "text": "The most dangerous phrase in the language is: We have always done it this way.",
+      "author": "Grace Hopper",
+      "source": "Navy & Computing Lectures",
+      "difficulty": "standard"
+    },
+    {
+      "id": "hopper-02",
+      "text": "It is easier to ask forgiveness than it is to get permission.",
+      "author": "Grace Hopper",
+      "source": "Chips Ahoy, 1986",
+      "difficulty": "quick"
+    },
+    {
+      "id": "torvalds-01",
+      "text": "Talk is cheap. Show me the code.",
+      "author": "Linus Torvalds",
+      "source": "Linux Kernel Mailing List, 2000",
+      "difficulty": "quick"
+    },
+    {
+      "id": "torvalds-02",
+      "text": "Bad programmers worry about the code. Good programmers worry about data structures and their relationships.",
+      "author": "Linus Torvalds",
+      "source": "Git Mailing List, 2006",
+      "difficulty": "standard"
+    },
+    {
+      "id": "kay-01",
+      "text": "The best way to predict the future is to invent it.",
+      "author": "Alan Kay",
+      "source": "Xerox PARC, 1971",
+      "difficulty": "quick"
+    },
+    {
+      "id": "kay-02",
+      "text": "Simple things should be simple, complex things should be possible.",
+      "author": "Alan Kay",
+      "source": "Object-Oriented Design Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "zawinski-01",
+      "text": "Some people, when confronted with a problem, think: I know, I'll use regular expressions. Now they have two problems.",
+      "author": "Jamie Zawinski",
+      "source": "Usenet, 1997",
+      "difficulty": "standard"
+    },
+    {
+      "id": "brooks-01",
+      "text": "Adding manpower to a late software project makes it later.",
+      "author": "Fred Brooks",
+      "source": "The Mythical Man-Month",
+      "difficulty": "quick"
+    },
+    {
+      "id": "hoare-01",
+      "text": "There are two ways of constructing a software design: one way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies.",
+      "author": "C.A.R. Hoare",
+      "source": "Turing Award Lecture, 1980",
+      "difficulty": "long"
+    },
+    {
+      "id": "thompson-01",
+      "text": "When in doubt, use brute force.",
+      "author": "Ken Thompson",
+      "source": "Unix Philosophy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "thompson-02",
+      "text": "One of my most productive days was throwing away one thousand lines of code.",
+      "author": "Ken Thompson",
+      "source": "Unix Folklore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "hofstadter-01",
+      "text": "Hofstadter's Law: It always takes longer than you expect, even when you take into account Hofstadter's Law.",
+      "author": "Douglas Hofstadter",
+      "source": "Godel, Escher, Bach",
+      "difficulty": "standard"
+    },
+    {
+      "id": "murphy-01",
+      "text": "Anything that can go wrong, will go wrong, and usually at the worst possible moment.",
+      "author": "Murphy's Law",
+      "source": "Engineering Folklore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "sturgeons-01",
+      "text": "Ninety percent of everything is crud.",
+      "author": "Theodore Sturgeon",
+      "source": "Sturgeon's Law",
+      "difficulty": "quick"
+    },
+    {
+      "id": "hanlon-01",
+      "text": "Never attribute to malice that which is adequately explained by stupidity.",
+      "author": "Hanlon's Razor",
+      "source": "Murphy's Law Book Two",
+      "difficulty": "standard"
+    },
+    {
+      "id": "postel-01",
+      "text": "Be conservative in what you send, be liberal in what you accept.",
+      "author": "Jon Postel",
+      "source": "RFC 761 (Postel's Law)",
+      "difficulty": "quick"
+    },
+    {
+      "id": "goodhart-01",
+      "text": "When a measure becomes a target, it ceases to be a good measure.",
+      "author": "Marilyn Strathern",
+      "source": "Goodhart's Law",
+      "difficulty": "quick"
+    }
+  ]
+}

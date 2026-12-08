@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "wit-one-liners",
+      "file": "wit-one-liners.json",
+      "title": "Razor-Sharp One-Liners",
+      "description": "Quick, punchy zingers from Oscar Wilde, Mark Twain, Dorothy Parker, Groucho Marx, and Steven Wright."
+    },
+    {
+      "id": "literary-absurdity",
+      "file": "literary-absurdity.json",
+      "title": "Humorous Short Paragraphs",
+      "description": "Longer comedic passages and multi-sentence musings from Douglas Adams, Terry Pratchett, Jerome K. Jerome, and Kurt Vonnegut."
+    },
+    {
+      "id": "devils-dictionary",
+      "file": "devils-dictionary.json",
+      "title": "The Devil's Dictionary",
+      "description": "Cynical, dryly hilarious definitions from Ambrose Bierce's 1906 satirical lexicon."
+    },
+    {
+      "id": "gazette-original-wit",
+      "file": "gazette-original-wit.json",
+      "title": "The Gazette's Original Snark",
+      "description": "Brand-new original observations and deadpan aphorisms written exclusively for UNDERPANTS — impossible to guess from memory!"
+    },
+    {
+      "id": "gazette-cryptogram-challenges",
+      "file": "gazette-cryptogram-challenges.json",
+      "title": "Solver's Gauntlet (Original Challenges)",
+      "description": "Custom-crafted cryptogram workouts: double-letter storms, zero-E traps, contraction clinics, and mini-mysteries."
+    },
+    {
+      "id": "science-and-cosmos",
+      "file": "science-and-cosmos.json",
+      "title": "Science, Cosmos & Curious Minds",
+      "description": "Wonder, skepticism, and sharp observations from Carl Sagan, Richard Feynman, Marie Curie, Einstein, and Turing."
+    },
+    {
+      "id": "philosophy-and-stoics",
+      "file": "philosophy-and-stoics.json",
+      "title": "Philosophers, Stoics & Rebels",
+      "description": "Timeless aphorisms and stoic grit from Marcus Aurelius, Seneca, Diogenes, Bertrand Russell, and Voltaire."
+    },
+    {
+      "id": "stoic-and-ancient",
+      "file": "stoic-and-ancient.json",
+      "title": "Ancient Epigrams & Classical Wit",
+      "description": "Sharpened wisdom from Rome, Greece, and antiquity — Virgil, Cicero, Horace, Plutarch, Heraclitus, and Epictetus."
+    },
+    {
+      "id": "victorian-salon-wit",
+      "file": "victorian-salon-wit.json",
+      "title": "Victorian Salon & Epigrams",
+      "description": "Sharp parlor wit and polite devastation from Wilde, Twain, Swift, Austen, Chesterton, and La Rochefoucauld."
+    },
+    {
+      "id": "aesop-and-fables",
+      "file": "aesop-and-fables.json",
+      "title": "Aesop's Fables & Classic Morals",
+      "description": "Timeless lessons and witty morals from ancient fables and folklore."
+    },
+    {
+      "id": "cinema-and-scifi",
+      "file": "cinema-and-scifi.json",
+      "title": "Cinema, Sci-Fi & Iconic Lines",
+      "description": "Unforgettable lines from Dune, Monty Python, The Princess Bride, Star Trek, Tolkien, and classic films."
+    },
+    {
+      "id": "classic-literature",
+      "file": "classic-literature.json",
+      "title": "Classic Literature & Opening Lines",
+      "description": "Iconic first sentences and memorable passages from Jane Austen, Dickens, Orwell, Conan Doyle, and Shakespeare."
+    },
+    {
+      "id": "nature-and-wanderlust",
+      "file": "nature-and-wanderlust.json",
+      "title": "Nature, Sea & Wanderlust",
+      "description": "Classic reflections on wilderness, voyages, mountains, and the open road from Muir, Thoreau, Emerson, and Stevenson."
+    },
+    {
+      "id": "history-and-misfits",
+      "file": "history-and-misfits.json",
+      "title": "History, Statesmen & Cheeky Retorts",
+      "description": "Sharp comebacks and wisdom from Churchill, Benjamin Franklin, Sun Tzu, Eleanor Roosevelt, and Yogi Berra."
+    },
+    {
+      "id": "tech-and-programmers",
+      "file": "tech-and-programmers.json",
+      "title": "Programmers, Hackers & Murphy's Law",
+      "description": "Hard-won truths about code, debugging, complexity, and engineering laws from Knuth, Dijkstra, Hopper, and Torvalds."
+    },
+    {
+      "id": "cryptic-and-wordplay",
+      "file": "cryptic-and-wordplay.json",
+      "title": "Puns, Paradoxes & Brain-Twisters",
+      "description": "Cheeky wordplay, pangrams, zero-E traps, and deadpan absurdities built to challenge cryptogram solvers."
+    },
+    {
+      "id": "proverbs-worldwide",
+      "file": "proverbs-worldwide.json",
+      "title": "World Proverbs & Folk Wisdom",
+      "description": "Pithy, cheeky, and battle-tested sayings passed down across cultures around the globe."
+    },
+    {
+      "id": "food-coffee-and-drink",
+      "file": "food-coffee-and-drink.json",
+      "title": "Food, Coffee & Culinary Wit",
+      "description": "Sharp remarks about cooking, caffeine, dining, and the noble pursuit of a good meal."
+    },
+    {
+      "id": "animals-and-cats",
+      "file": "animals-and-cats.json",
+      "title": "Cats, Dogs & Creature Comforts",
+      "description": "Sharp observations on our furry, feathered, and thoroughly judgmental companions."
+    },
+    {
+      "id": "music-art-and-creativity",
+      "file": "music-art-and-creativity.json",
+      "title": "Art, Music & Creative Sparks",
+      "description": "Inspiration, rebellion, and studio wisdom from painters, musicians, and writers."
+    },
+    {
+      "id": "mystery-spies-and-ciphers",
+      "file": "mystery-spies-and-ciphers.json",
+      "title": "Spies, Detectives & Secret Codes",
+      "description": "Noir detective lines, espionage wisdom, and classic thoughts on cryptography and secrecy."
+    },
+    {
+      "id": "gazette-original-wit-vol2",
+      "file": "gazette-original-wit-vol2.json",
+      "title": "The Gazette's Original Snark Vol. II",
+      "description": "Twenty-five fresh original deadpan aphorisms and modern-life observations written exclusively for UNDERPANTS — impossible to guess from memory!"
+    },
+    {
+      "id": "mythology-and-legends",
+      "file": "mythology-and-legends.json",
+      "title": "Mythology, Folklore & Tall Tales",
+      "description": "Timeless wisdom, tricksters, labyrinths, and heroic misadventures from Greek, Norse, and world mythology."
+    },
+    {
+      "id": "games-chess-and-strategy",
+      "file": "games-chess-and-strategy.json",
+      "title": "Games, Chess & Clever Strategy",
+      "description": "Sharp lines, grandmaster zingers, and clever observations about chess, poker, dice, and outthinking your rivals."
+    },
+    {
+      "id": "books-and-bookworms",
+      "file": "books-and-bookworms.json",
+      "title": "Books, Libraries & Bookworms",
+      "description": "Witty reflections on reading, overflowing bookshelves, secondhand bookshops, and the stubborn art of writing."
+    }
+  ]
+}

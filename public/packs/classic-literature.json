@@ -1,0 +1,184 @@
+{
+  "id": "classic-literature",
+  "title": "Classic Literature & Opening Lines",
+  "description": "Iconic first sentences and memorable passages from the world's great novels.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "austen-01",
+      "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+      "author": "Jane Austen",
+      "source": "Pride and Prejudice",
+      "difficulty": "standard"
+    },
+    {
+      "id": "austen-02",
+      "text": "There is nothing I would not do for those who are really my friends. I have no notion of loving people by halves; it is not my nature.",
+      "author": "Jane Austen",
+      "source": "Northanger Abbey",
+      "difficulty": "long"
+    },
+    {
+      "id": "dickens-01",
+      "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+      "author": "Charles Dickens",
+      "source": "A Tale of Two Cities",
+      "difficulty": "standard"
+    },
+    {
+      "id": "dickens-02",
+      "text": "Marley was dead: to begin with. There is no doubt whatever about that.",
+      "author": "Charles Dickens",
+      "source": "A Christmas Carol",
+      "difficulty": "standard"
+    },
+    {
+      "id": "orwell-01",
+      "text": "It was a bright cold day in April, and the clocks were striking thirteen.",
+      "author": "George Orwell",
+      "source": "Nineteen Eighty-Four",
+      "difficulty": "standard"
+    },
+    {
+      "id": "orwell-02",
+      "text": "All animals are equal, but some animals are more equal than others.",
+      "author": "George Orwell",
+      "source": "Animal Farm",
+      "difficulty": "standard"
+    },
+    {
+      "id": "carroll-01",
+      "text": "Why, sometimes I have believed as many as six impossible things before breakfast.",
+      "author": "Lewis Carroll",
+      "source": "Through the Looking-Glass",
+      "difficulty": "standard"
+    },
+    {
+      "id": "carroll-02",
+      "text": "Begin at the beginning, the King said gravely, and go on till you come to the end: then stop.",
+      "author": "Lewis Carroll",
+      "source": "Alice's Adventures in Wonderland",
+      "difficulty": "standard"
+    },
+    {
+      "id": "carroll-03",
+      "text": "If you don't know where you are going, any road will get you there.",
+      "author": "Lewis Carroll",
+      "source": "Alice's Adventures in Wonderland",
+      "difficulty": "standard"
+    },
+    {
+      "id": "doyle-01",
+      "text": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth.",
+      "author": "Arthur Conan Doyle",
+      "source": "The Sign of the Four",
+      "difficulty": "standard"
+    },
+    {
+      "id": "doyle-02",
+      "text": "It is a capital mistake to theorize before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts.",
+      "author": "Arthur Conan Doyle",
+      "source": "A Scandal in Bohemia",
+      "difficulty": "long"
+    },
+    {
+      "id": "doyle-03",
+      "text": "You see, but you do not observe. The distinction is clear.",
+      "author": "Arthur Conan Doyle",
+      "source": "A Scandal in Bohemia",
+      "difficulty": "quick"
+    },
+    {
+      "id": "melville-01",
+      "text": "Call me Ishmael. Some years ago, having little or no money in my purse, I thought I would sail about a little and see the watery part of the world.",
+      "author": "Herman Melville",
+      "source": "Moby-Dick",
+      "difficulty": "long"
+    },
+    {
+      "id": "shelley-01",
+      "text": "Beware; for I am fearless, and therefore powerful.",
+      "author": "Mary Shelley",
+      "source": "Frankenstein",
+      "difficulty": "quick"
+    },
+    {
+      "id": "fitzgerald-01",
+      "text": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+      "author": "F. Scott Fitzgerald",
+      "source": "The Great Gatsby",
+      "difficulty": "standard"
+    },
+    {
+      "id": "kafka-01",
+      "text": "As Gregor Samsa awoke one morning from uneasy dreams he found himself transformed in his bed into a gigantic insect.",
+      "author": "Franz Kafka",
+      "source": "The Metamorphosis",
+      "difficulty": "standard"
+    },
+    {
+      "id": "poe-01",
+      "text": "All that we see or seem is but a dream within a dream.",
+      "author": "Edgar Allan Poe",
+      "source": "A Dream Within a Dream",
+      "difficulty": "quick"
+    },
+    {
+      "id": "poe-02",
+      "text": "Deep into that darkness peering, long I stood there wondering, fearing, doubting, dreaming dreams no mortal ever dared to dream before.",
+      "author": "Edgar Allan Poe",
+      "source": "The Raven",
+      "difficulty": "long"
+    },
+    {
+      "id": "shakespeare-01",
+      "text": "All the world's a stage, and all the men and women merely players.",
+      "author": "William Shakespeare",
+      "source": "As You Like It",
+      "difficulty": "standard"
+    },
+    {
+      "id": "shakespeare-02",
+      "text": "There are more things in heaven and earth, Horatio, than are dreamt of in your philosophy.",
+      "author": "William Shakespeare",
+      "source": "Hamlet",
+      "difficulty": "standard"
+    },
+    {
+      "id": "shakespeare-03",
+      "text": "The fault, dear Brutus, is not in our stars, but in ourselves, that we are underlings.",
+      "author": "William Shakespeare",
+      "source": "Julius Caesar",
+      "difficulty": "standard"
+    },
+    {
+      "id": "dumas-01",
+      "text": "All human wisdom is contained in these two words: Wait and Hope.",
+      "author": "Alexandre Dumas",
+      "source": "The Count of Monte Cristo",
+      "difficulty": "quick"
+    },
+    {
+      "id": "stoker-01",
+      "text": "Listen to them, the children of the night. What music they make!",
+      "author": "Bram Stoker",
+      "source": "Dracula",
+      "difficulty": "quick"
+    },
+    {
+      "id": "woolf-01",
+      "text": "You cannot find peace by avoiding life.",
+      "author": "Virginia Woolf",
+      "source": "The Hours (Attributed)",
+      "difficulty": "quick"
+    },
+    {
+      "id": "dostoevsky-01",
+      "text": "The mystery of human existence lies not in just staying alive, but in finding something to live for.",
+      "author": "Fyodor Dostoevsky",
+      "source": "The Brothers Karamazov",
+      "difficulty": "standard"
+    }
+  ]
+}

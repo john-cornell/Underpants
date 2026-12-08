@@ -1,0 +1,184 @@
+{
+  "id": "proverbs-worldwide",
+  "title": "World Proverbs & Folk Wisdom",
+  "description": "Pithy, cheeky, and battle-tested sayings passed down across cultures around the globe.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "prov-01",
+      "text": "Fall seven times, stand up eight.",
+      "author": "Japanese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-02",
+      "text": "The best time to plant a tree was twenty years ago. The second best time is now.",
+      "author": "Chinese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-03",
+      "text": "When the winds of change blow, some people build walls and others build windmills.",
+      "author": "Chinese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-04",
+      "text": "If you want to go fast, go alone. If you want to go far, go together.",
+      "author": "African Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-05",
+      "text": "Smooth seas do not make skillful sailors.",
+      "author": "African Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-06",
+      "text": "Even monkeys fall from trees.",
+      "author": "Japanese Proverb",
+      "source": "Saru mo ki kara ochiru",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-07",
+      "text": "A society grows great when old men plant trees whose shade they know they shall never sit in.",
+      "author": "Greek Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-08",
+      "text": "May you live in interesting times, and may you find what you are looking for.",
+      "author": "Folk Curse",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-09",
+      "text": "Do not count your chickens before they are hatched, nor your sheep before the wolf is asleep.",
+      "author": "European Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-10",
+      "text": "Between saying and doing, many a pair of shoes is worn out.",
+      "author": "Italian Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-11",
+      "text": "At the end of the game, the king and the pawn go back into the same box.",
+      "author": "Italian Proverb",
+      "source": "Chess & Folk Wisdom",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-12",
+      "text": "Trust in Allah, but tie your camel first.",
+      "author": "Arab Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-13",
+      "text": "A fool and his money are soon parted, usually at a very lively tavern.",
+      "author": "English Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-14",
+      "text": "Measure seven times, cut once.",
+      "author": "Russian Proverb",
+      "source": "Craftsman's Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-15",
+      "text": "If the mountain will not come to you, pack a good pair of boots and start walking.",
+      "author": "Folk Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-16",
+      "text": "A good laugh and a long sleep are the two best cures for anything.",
+      "author": "Irish Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-17",
+      "text": "Never interrupt your enemy when he is making a mistake.",
+      "author": "Napoleon Bonaparte",
+      "source": "Strategic Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-18",
+      "text": "The axe forgets, but the tree remembers.",
+      "author": "African Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-19",
+      "text": "Not my circus, not my monkeys.",
+      "author": "Polish Proverb",
+      "source": "Nie moj cyrk, nie moje malpy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-20",
+      "text": "He who asks a question is a fool for five minutes; he who does not ask a question remains a fool forever.",
+      "author": "Chinese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-21",
+      "text": "Beware the fury of a patient man.",
+      "author": "John Dryden",
+      "source": "Absalom and Achitophel",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-22",
+      "text": "A ship in harbor is safe, but that is not what ships are built for.",
+      "author": "John A. Shedd",
+      "source": "Salt from My Attic",
+      "difficulty": "standard"
+    },
+    {
+      "id": "prov-23",
+      "text": "The frog in the well knows nothing of the great ocean.",
+      "author": "Japanese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-24",
+      "text": "Empty vessels make the most noise.",
+      "author": "Plato & Folk Proverb",
+      "source": "Classical Saying",
+      "difficulty": "quick"
+    },
+    {
+      "id": "prov-25",
+      "text": "Vision without action is a daydream. Action without vision is a nightmare.",
+      "author": "Japanese Proverb",
+      "source": "Traditional Saying",
+      "difficulty": "standard"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "food-coffee-and-drink",
+  "title": "Food, Coffee & Culinary Wit",
+  "description": "Sharp remarks about cooking, caffeine, dining, and the noble pursuit of a good meal.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "food-01",
+      "text": "There is no sincerer love than the love of food.",
+      "author": "George Bernard Shaw",
+      "source": "Man and Superman",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-02",
+      "text": "People who love to eat are always the best people.",
+      "author": "Julia Child",
+      "source": "My Life in France",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-03",
+      "text": "With enough butter, anything is good.",
+      "author": "Julia Child",
+      "source": "The French Chef",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-04",
+      "text": "Your body is not a temple, it's an amusement park. Enjoy the ride.",
+      "author": "Anthony Bourdain",
+      "source": "Kitchen Confidential",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-05",
+      "text": "Good food is very often, even most often, simple food.",
+      "author": "Anthony Bourdain",
+      "source": "Kitchen Confidential",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-06",
+      "text": "Part of the secret of success in life is to eat what you like and let the food fight it out inside.",
+      "author": "Mark Twain",
+      "source": "Notebook",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-07",
+      "text": "Cauliflower is nothing but cabbage with a college education.",
+      "author": "Mark Twain",
+      "source": "Pudd'nhead Wilson",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-08",
+      "text": "After a good dinner one can forgive anybody, even one's own relations.",
+      "author": "Oscar Wilde",
+      "source": "A Woman of No Importance",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-09",
+      "text": "A mathematician is a device for turning coffee into theorems.",
+      "author": "Alfred Renyi",
+      "source": "Attributed via Paul Erdos",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-10",
+      "text": "I have measured out my life with coffee spoons.",
+      "author": "T.S. Eliot",
+      "source": "The Love Song of J. Alfred Prufrock",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-11",
+      "text": "Coffee should be black as hell, strong as death, and sweet as love.",
+      "author": "Turkish Proverb",
+      "source": "Coffeehouse Lore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-12",
+      "text": "I cook with wine; sometimes I even add it to the food.",
+      "author": "W.C. Fields",
+      "source": "Classic Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-13",
+      "text": "Never eat more than you can lift.",
+      "author": "Miss Piggy",
+      "source": "Miss Piggy's Guide to Life",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-14",
+      "text": "A balanced diet means a cookie in each hand.",
+      "author": "Barbara Johnson",
+      "source": "Kitchen Humor",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-15",
+      "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+      "author": "Virginia Woolf",
+      "source": "A Room of One's Own",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-16",
+      "text": "Age appears to be best in four things: old wood best to burn, old wine to drink, old friends to trust, and old authors to read.",
+      "author": "Francis Bacon",
+      "source": "Apophthegms",
+      "difficulty": "long"
+    },
+    {
+      "id": "food-17",
+      "text": "Tell me what you eat, and I will tell you what you are.",
+      "author": "Jean Anthelme Brillat-Savarin",
+      "source": "The Physiology of Taste",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-18",
+      "text": "The discovery of a new dish does more for human happiness than the discovery of a new star.",
+      "author": "Jean Anthelme Brillat-Savarin",
+      "source": "The Physiology of Taste",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-19",
+      "text": "You don't need a silver fork to eat good food.",
+      "author": "Paul Prudhomme",
+      "source": "Louisiana Kitchen",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-20",
+      "text": "Vegetables are a must on a diet. I suggest carrot cake, zucchini bread, and pumpkin pie.",
+      "author": "Jim Davis",
+      "source": "Garfield Philosophy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-21",
+      "text": "Life is uncertain. Eat dessert first.",
+      "author": "Ernestine Ulmer",
+      "source": "Culinary Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-22",
+      "text": "If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.",
+      "author": "J.R.R. Tolkien",
+      "source": "The Hobbit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "food-23",
+      "text": "First we eat, then we do everything else.",
+      "author": "M.F.K. Fisher",
+      "source": "The Gastronomical Me",
+      "difficulty": "quick"
+    },
+    {
+      "id": "food-24",
+      "text": "Stressed spelled backwards is desserts. Coincidence? I think not.",
+      "author": "Gazette Kitchen Desk",
+      "source": "Sunday Supplement",
+      "difficulty": "quick"
+    }
+  ]
+}

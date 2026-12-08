@@ -1,0 +1,184 @@
+{
+  "id": "stoic-and-ancient",
+  "title": "Ancient Epigrams & Classical Wit",
+  "description": "Sharpened wisdom from Rome, Greece, and antiquity — short, punchy, and built to last two millennia.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "anc-01",
+      "text": "Fortune favors the bold.",
+      "author": "Virgil",
+      "source": "Aeneid",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-02",
+      "text": "While we wait for life, life passes.",
+      "author": "Seneca",
+      "source": "Epistles",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-03",
+      "text": "Begin at once to live, and count each separate day as a separate life.",
+      "author": "Seneca",
+      "source": "Letters from a Stoic",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-04",
+      "text": "Difficulties strengthen the mind, as labor does the body.",
+      "author": "Seneca",
+      "source": "Moral Letters",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-05",
+      "text": "If a man knows not to which port he sails, no wind is favorable.",
+      "author": "Seneca",
+      "source": "Letters from a Stoic",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-06",
+      "text": "The happiness of your life depends upon the quality of your thoughts.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-07",
+      "text": "The best revenge is to be unlike him who performed the injury.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-08",
+      "text": "When you arise in the morning, think of what a precious privilege it is to be alive, to breathe, to think, to enjoy, to love.",
+      "author": "Marcus Aurelius",
+      "source": "Meditations",
+      "difficulty": "long"
+    },
+    {
+      "id": "anc-09",
+      "text": "No man is free who is not master of himself.",
+      "author": "Epictetus",
+      "source": "Discourses",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-10",
+      "text": "First say to yourself what you would be; and then do what you have to do.",
+      "author": "Epictetus",
+      "source": "Discourses",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-11",
+      "text": "Wealth consists not in having great possessions, but in having few wants.",
+      "author": "Epictetus",
+      "source": "Fragments",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-12",
+      "text": "A room without books is like a body without a soul.",
+      "author": "Marcus Tullius Cicero",
+      "source": "Classical Attribution",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-13",
+      "text": "Gratitude is not only the greatest of virtues, but the parent of all others.",
+      "author": "Marcus Tullius Cicero",
+      "source": "Pro Plancio",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-14",
+      "text": "Seize the day, putting as little trust as possible in tomorrow.",
+      "author": "Horace",
+      "source": "Odes",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-15",
+      "text": "He who has begun has half done. Dare to be wise; begin!",
+      "author": "Horace",
+      "source": "Epistles",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-16",
+      "text": "Adversity has the effect of eliciting talents which in prosperous circumstances would have lain dormant.",
+      "author": "Horace",
+      "source": "Satires",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-17",
+      "text": "A rolling stone gathers no moss, though it certainly sees plenty of scenery.",
+      "author": "Publilius Syrus (Adapted)",
+      "source": "Maxims",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-18",
+      "text": "Anyone can hold the helm when the sea is calm.",
+      "author": "Publilius Syrus",
+      "source": "Sententiae",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-19",
+      "text": "No one ever steps in the same river twice, for it is not the same river and he is not the same man.",
+      "author": "Heraclitus",
+      "source": "Fragments",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-20",
+      "text": "Character is destiny.",
+      "author": "Heraclitus",
+      "source": "Fragments",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-21",
+      "text": "The mind is not a vessel to be filled, but a fire to be kindled.",
+      "author": "Plutarch",
+      "source": "On Listening to Lectures",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-22",
+      "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "author": "Will Durant (on Aristotle)",
+      "source": "The Story of Philosophy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-23",
+      "text": "Knowing yourself is the beginning of all wisdom.",
+      "author": "Aristotle",
+      "source": "Classical Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "anc-24",
+      "text": "Life is short, the art long, opportunity fleeting, experiment perilous, judgment difficult.",
+      "author": "Hippocrates",
+      "source": "Aphorisms",
+      "difficulty": "standard"
+    },
+    {
+      "id": "anc-25",
+      "text": "Knowing others is intelligence; knowing yourself is true wisdom. Mastering others is strength; mastering yourself is true power.",
+      "author": "Lao Tzu",
+      "source": "Tao Te Ching",
+      "difficulty": "long"
+    }
+  ]
+}

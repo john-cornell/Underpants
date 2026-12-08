@@ -1,0 +1,184 @@
+{
+  "id": "books-and-bookworms",
+  "title": "Books, Libraries & Bookworms",
+  "description": "Witty reflections on reading, overflowing bookshelves, secondhand bookshops, and the stubborn art of writing.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "book-01",
+      "text": "A house without bookshelves looks suspiciously like a hotel lobby waiting for someone to check out.",
+      "author": "Gazette Reading Room",
+      "source": "Interior Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-02",
+      "text": "I have always imagined that Paradise will be a kind of library.",
+      "author": "Jorge Luis Borges",
+      "source": "Poem of the Gifts",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-03",
+      "text": "Never trust anyone who has not brought a book with them.",
+      "author": "Lemony Snicket",
+      "source": "Horseradish",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-04",
+      "text": "Buying books and reading them are two completely separate hobbies, and both deserve proper shelf space.",
+      "author": "Gazette Literary Desk",
+      "source": "Bookshop Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-05",
+      "text": "There is no friend as loyal as a book.",
+      "author": "Ernest Hemingway",
+      "source": "Attributed",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-06",
+      "text": "A classic is a book that people praise and don't read.",
+      "author": "Mark Twain",
+      "source": "Following the Equator",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-07",
+      "text": "So many books, so little time.",
+      "author": "Frank Zappa",
+      "source": "Interview",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-08",
+      "text": "Beware the person who only ever owns one book and insists it answers every question in the universe.",
+      "author": "Gazette Literary Desk",
+      "source": "Marginalia",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-09",
+      "text": "If you only read the books that everyone else is reading, you can only think what everyone else is thinking.",
+      "author": "Haruki Murakami",
+      "source": "Norwegian Wood",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-10",
+      "text": "The person who does not read good books has no advantage over the person who cannot read them.",
+      "author": "Mark Twain",
+      "source": "Attributed",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-11",
+      "text": "A good library smells faintly of cedar wood, old glue, rain on stone steps, and ten thousand quiet adventures.",
+      "author": "Gazette Reading Room",
+      "source": "Library Essay",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-12",
+      "text": "Never lend a favorite paperback unless you are emotionally prepared to attend its quiet funeral.",
+      "author": "Gazette Book Club",
+      "source": "Lending Rules",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-13",
+      "text": "Reading is a discount ticket to everywhere, and your luggage never gets lost at the airport.",
+      "author": "Gazette Literary Desk",
+      "source": "Armchair Travel",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-14",
+      "text": "We read to know we are not alone.",
+      "author": "William Nicholson",
+      "source": "Shadowlands",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-15",
+      "text": "A reader lives a thousand lives before he dies. The man who never reads lives only one.",
+      "author": "George R.R. Martin",
+      "source": "A Dance with Dragons",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-16",
+      "text": "Just one more chapter is the most charming lie ever told by a lamp at two in the morning.",
+      "author": "Gazette Night Owl",
+      "source": "Bedside Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-17",
+      "text": "Easy reading is damn hard writing.",
+      "author": "Nathaniel Hawthorne",
+      "source": "Notebooks",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-18",
+      "text": "There is no greater agony than bearing an untold story inside you.",
+      "author": "Maya Angelou",
+      "source": "I Know Why the Caged Bird Sings",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-19",
+      "text": "Every secondhand bookshop contains at least one wobbling staircase, one sleeping cat, and the exact book you did not know you needed.",
+      "author": "Gazette Literary Desk",
+      "source": "Bookshop Guide",
+      "difficulty": "long"
+    },
+    {
+      "id": "book-20",
+      "text": "A good bookmark is anything flat within arm's reach, including grocery receipts, boarding passes, and yesterday's envelope.",
+      "author": "Gazette Reading Room",
+      "source": "Page Markers",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-21",
+      "text": "Literature is news that stays news.",
+      "author": "Ezra Pound",
+      "source": "ABC of Reading",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-22",
+      "text": "Books are uniquely portable magic.",
+      "author": "Stephen King",
+      "source": "On Writing",
+      "difficulty": "quick"
+    },
+    {
+      "id": "book-23",
+      "text": "Whenever I get a little money I buy books, and if any is left I buy food and clothes.",
+      "author": "Desiderius Erasmus",
+      "source": "Letters",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-24",
+      "text": "Fill your house with stacks of books, in all the crannies and all the nooks.",
+      "author": "Dr. Seuss",
+      "source": "Attributed",
+      "difficulty": "standard"
+    },
+    {
+      "id": "book-25",
+      "text": "The first draft of anything is garbage, which is why editors and red pencils were invented.",
+      "author": "Gazette Editorial Desk",
+      "source": "Writing Advice",
+      "difficulty": "standard"
+    }
+  ]
+}

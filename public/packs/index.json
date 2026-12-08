@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "wit-and-one-liners",
+      "file": "wit-and-one-liners.json",
+      "title": "Wit & Razor One-Liners",
+      "description": "Sharp, timeless quips from Oscar Wilde, Mark Twain, Dorothy Parker, Groucho Marx & Steven Wright.",
+      "difficulty": "Classic",
+      "count": 16
+    },
+    {
+      "id": "devils-dictionary",
+      "file": "devils-dictionary.json",
+      "title": "The Devil's Dictionary",
+      "description": "Ambrose Bierce's wickedly sarcastic definitions — punchy, clever, and delicious to crack.",
+      "difficulty": "Clever",
+      "count": 14
+    },
+    {
+      "id": "humorous-paragraphs",
+      "file": "humorous-paragraphs.json",
+      "title": "Humorous Short Paragraphs",
+      "description": "Longer comedic passages & multi-sentence gems from Douglas Adams, Terry Pratchett, Kurt Vonnegut, P.G. Wodehouse & Jerome K. Jerome.",
+      "difficulty": "Extended",
+      "count": 12
+    }
+  ]
+}

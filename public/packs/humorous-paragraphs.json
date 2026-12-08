@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "humorous-paragraphs",
+  "title": "Humorous Short Paragraphs",
+  "description": "Longer comedic passages & multi-sentence gems from Douglas Adams, Terry Pratchett, Kurt Vonnegut, P.G. Wodehouse & Jerome K. Jerome.",
+  "curator": "UNDERPANTS Gazette",
+  "difficulty": "Extended",
+  "puzzles": [
+    {
+      "id": "adams-01",
+      "text": "In the beginning the Universe was created. This has made a lot of people very angry and been widely regarded as a bad move.",
+      "author": "Douglas Adams",
+      "source": "The Restaurant at the End of the Universe",
+      "category": "Sci-Fi Comedy"
+    },
+    {
+      "id": "adams-02",
+      "text": "A common mistake that people make when trying to design something completely foolproof is to underestimate the ingenuity of complete fools.",
+      "author": "Douglas Adams",
+      "source": "Mostly Harmless",
+      "category": "Satire"
+    },
+    {
+      "id": "adams-03",
+      "text": "I love deadlines. I love the whooshing noise they make as they go by.",
+      "author": "Douglas Adams",
+      "source": "The Salmon of Doubt",
+      "category": "Writing"
+    },
+    {
+      "id": "adams-04",
+      "text": "The first ten million years were the worst, and the second ten million years, they were the worst too. The third ten million I did not enjoy at all. After that I went into a bit of a decline.",
+      "author": "Douglas Adams",
+      "source": "The Restaurant at the End of the Universe",
+      "category": "Short Paragraph"
+    },
+    {
+      "id": "adams-05",
+      "text": "There is a theory which states that if ever anyone discovers exactly what the Universe is for and why it is here, it will instantly disappear and be replaced by something even more bizarre and inexplicable. There is another theory which states that this has already happened.",
+      "author": "Douglas Adams",
+      "source": "The Restaurant at the End of the Universe",
+      "category": "Short Paragraph"
+    },
+    {
+      "id": "pratchett-01",
+      "text": "The trouble with having an open mind, of course, is that people will insist on coming along and trying to put things in it.",
+      "author": "Terry Pratchett",
+      "source": "Diggers",
+      "category": "Wit"
+    },
+    {
+      "id": "pratchett-02",
+      "text": "Light thinks it travels faster than anything else, but it is wrong. No matter how fast light travels, it finds the dark has always got there first, and is waiting for it.",
+      "author": "Terry Pratchett",
+      "source": "Reaper Man",
+      "category": "Short Paragraph"
+    },
+    {
+      "id": "pratchett-03",
+      "text": "Wisdom comes from experience. Experience is often a result of lack of wisdom.",
+      "author": "Terry Pratchett",
+      "source": "Discworld",
+      "category": "Observation"
+    },
+    {
+      "id": "vonnegut-01",
+      "text": "I apologize because of the terrible mess the planet is in. But it has always been a mess. There have never been any Good Old Days, there have just been days. And as I say to my grandchildren, do not look at me. I just got here myself.",
+      "author": "Kurt Vonnegut",
+      "source": "Commencement Address",
+      "category": "Short Paragraph"
+    },
+    {
+      "id": "wodehouse-01",
+      "text": "A melancholy-looking man, he had the appearance of one who has searched for the leak in life's gas-pipe with a lighted candle.",
+      "author": "P.G. Wodehouse",
+      "source": "The Man Upstairs",
+      "category": "British Humor"
+    },
+    {
+      "id": "wodehouse-02",
+      "text": "Uncle Fred was in top form. He is the sort of man who is always in top form; if he were not in top form, he would be dead.",
+      "author": "P.G. Wodehouse",
+      "source": "Uncle Fred in the Springtime",
+      "category": "British Humor"
+    },
+    {
+      "id": "jerome-01",
+      "text": "I like work: it fascinates me. I can sit and look at it for hours. I love to keep it by me: the idea of getting rid of it nearly breaks my heart.",
+      "author": "Jerome K. Jerome",
+      "source": "Three Men in a Boat",
+      "category": "Short Paragraph"
+    }
+  ]
+}

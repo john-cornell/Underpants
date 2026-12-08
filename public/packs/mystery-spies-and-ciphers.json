@@ -1,0 +1,177 @@
+{
+  "id": "mystery-spies-and-ciphers",
+  "title": "Spies, Detectives & Secret Codes",
+  "description": "Noir detective lines, espionage wisdom, and classic thoughts on cryptography and secrecy.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "spy-01",
+      "text": "Human ingenuity cannot concoct a cipher which human ingenuity cannot resolve.",
+      "author": "Edgar Allan Poe",
+      "source": "A Few Words on Secret Writing, 1841",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-02",
+      "text": "The enemy knows the system.",
+      "author": "Claude Shannon",
+      "source": "Shannon's Maxim, 1949",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-03",
+      "text": "Anyone, from the most clueless amateur to the best cryptographer, can create an algorithm that he himself can't break.",
+      "author": "Bruce Schneier",
+      "source": "Schneier's Law",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-04",
+      "text": "Security is a process, not a product.",
+      "author": "Bruce Schneier",
+      "source": "Secrets and Lies",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-05",
+      "text": "Once is happenstance. Twice is coincidence. Three times is enemy action.",
+      "author": "Ian Fleming",
+      "source": "Goldfinger",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-06",
+      "text": "The impossible could not have happened, therefore the impossible must be possible in spite of appearances.",
+      "author": "Agatha Christie",
+      "source": "Murder on the Orient Express",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-07",
+      "text": "It is the brain, the little gray cells on which one must rely. One must seek the truth within, not without.",
+      "author": "Agatha Christie",
+      "source": "Hercule Poirot",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-08",
+      "text": "Very few of us are what we seem.",
+      "author": "Agatha Christie",
+      "source": "The Man in the Brown Suit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-09",
+      "text": "When in doubt, have a man come through a door with a gun in his hand.",
+      "author": "Raymond Chandler",
+      "source": "The Simple Art of Murder",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-10",
+      "text": "There is no trap so deadly as the trap you set for yourself.",
+      "author": "Raymond Chandler",
+      "source": "The Long Goodbye",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-11",
+      "text": "A desk is a dangerous place from which to view the world.",
+      "author": "John le Carre",
+      "source": "The Honourable Schoolboy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-12",
+      "text": "The more identities a man has, the more they express the person they conceal.",
+      "author": "John le Carre",
+      "source": "Tinker Tailor Soldier Spy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-13",
+      "text": "There is nothing more deceptive than an obvious fact.",
+      "author": "Arthur Conan Doyle",
+      "source": "The Boscombe Valley Mystery",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-14",
+      "text": "Data! Data! Data! I can't make bricks without clay.",
+      "author": "Arthur Conan Doyle",
+      "source": "The Adventure of the Copper Beeches",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-15",
+      "text": "Every secret has a shelf life, and every lock eventually meets a patient locksmith.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Cipher Desk Editorial",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-16",
+      "text": "The Enigma machine had one fatal quirk: no letter could ever be encrypted as itself. That single clue helped crack the code.",
+      "author": "Bletchley Park History",
+      "source": "Cryptanalysis Notes",
+      "difficulty": "long"
+    },
+    {
+      "id": "spy-17",
+      "text": "A cryptosystem should be secure even if everything about the system, except the key, is public knowledge.",
+      "author": "Auguste Kerckhoffs",
+      "source": "Kerckhoffs's Principle, 1883",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-18",
+      "text": "What one man can invent another can discover.",
+      "author": "Arthur Conan Doyle",
+      "source": "The Adventure of the Dancing Men",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-19",
+      "text": "Keep your friends close, and your enemies closer.",
+      "author": "Michael Corleone",
+      "source": "The Godfather Part II",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-20",
+      "text": "In the game of secrets, silence is the loudest signal in the room.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Noir Desk",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-21",
+      "text": "Trust everyone, but always cut the cards.",
+      "author": "Finley Peter Dunne",
+      "source": "Mr. Dooley",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-22",
+      "text": "Knowledge is power, and a well-kept secret is interest compounding in the dark.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Cipher Desk Editorial",
+      "difficulty": "standard"
+    },
+    {
+      "id": "spy-23",
+      "text": "Just because you are paranoid doesn't mean they aren't after you.",
+      "author": "Joseph Heller",
+      "source": "Catch-22",
+      "difficulty": "quick"
+    },
+    {
+      "id": "spy-24",
+      "text": "Follow the pattern, question the obvious, and never underestimate a single-letter word.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Solver's Field Manual",
+      "difficulty": "standard"
+    }
+  ]
+}

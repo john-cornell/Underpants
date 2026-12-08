@@ -1,0 +1,184 @@
+{
+  "id": "games-chess-and-strategy",
+  "title": "Games, Chess & Clever Strategy",
+  "description": "Sharp lines, grandmaster zingers, and clever observations about chess, poker, dice, and outthinking your rivals.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "game-01",
+      "text": "Chess is a sea in which a gnat may drink and an elephant may bathe.",
+      "author": "Indian Proverb",
+      "source": "Traditional Chess Lore",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-02",
+      "text": "When you see a good move, look for a better one.",
+      "author": "Emanuel Lasker",
+      "source": "World Chess Champion",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-03",
+      "text": "Every chess master was once a beginner.",
+      "author": "Irving Chernev",
+      "source": "Logical Chess",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-04",
+      "text": "The blunders are all there on the board, waiting to be made.",
+      "author": "Savielly Tartakower",
+      "source": "Chess Aphorisms",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-05",
+      "text": "No one ever won a game of chess by resigning.",
+      "author": "Savielly Tartakower",
+      "source": "Chess Aphorisms",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-06",
+      "text": "Tactics is knowing what to do when there is something to do; strategy is knowing what to do when there is nothing to do.",
+      "author": "Savielly Tartakower",
+      "source": "Chess Aphorisms",
+      "difficulty": "long"
+    },
+    {
+      "id": "game-07",
+      "text": "Life is not a matter of holding good cards, but of playing a poor hand well.",
+      "author": "Robert Louis Stevenson",
+      "source": "Virginibus Puerisque",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-08",
+      "text": "You can discover more about a person in an hour of play than in a year of conversation.",
+      "author": "Attributed to Plato",
+      "source": "Classical Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-09",
+      "text": "A bad plan is better than no plan at all.",
+      "author": "Frank Marshall",
+      "source": "Chess Strategy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-10",
+      "text": "In the endgame, the king stops hiding behind his castle walls and marches boldly into the center of the battle.",
+      "author": "Gazette Chess Column",
+      "source": "Endgame Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-11",
+      "text": "Nothing tests family harmony quite like a four-hour board game where someone controls all the hotels on the red street.",
+      "author": "Gazette Parlor Desk",
+      "source": "Rainy Sunday Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-12",
+      "text": "If you cannot spot the sucker at the poker table in your first half hour, then you are the sucker.",
+      "author": "Amarillo Slim",
+      "source": "Poker Wisdom",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-13",
+      "text": "Luck is what happens when preparation meets opportunity, though rolling double sixes three times in a row certainly helps.",
+      "author": "Gazette Games Desk",
+      "source": "Dice & Destiny",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-14",
+      "text": "A knight on the rim is grim, unless it is leaping right into a royal fork that nobody noticed.",
+      "author": "Gazette Chess Column",
+      "source": "Tactical Exceptions",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-15",
+      "text": "The winner of a game is simply the player who makes the next-to-last mistake.",
+      "author": "Savielly Tartakower",
+      "source": "Chess Aphorisms",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-16",
+      "text": "Never interrupt your opponent while they are enthusiastically making a disastrous mistake.",
+      "author": "Napoleon Bonaparte",
+      "source": "Military Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-17",
+      "text": "A crossword teaches patience, a jigsaw teaches persistence, and a cryptogram teaches you to distrust every letter you see.",
+      "author": "Gazette Puzzle Editor",
+      "source": "Sunday Supplement",
+      "difficulty": "long"
+    },
+    {
+      "id": "game-18",
+      "text": "Pawns are the soul of chess, quietly marching forward one humble square at a time until they become queens.",
+      "author": "Francois-Andre Philidor",
+      "source": "Analysis of Chess",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-19",
+      "text": "In the game of Go, a single stone placed on the far side of the board can decide a battle fifty moves later.",
+      "author": "Gazette Strategy Desk",
+      "source": "Stones & Influence",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-20",
+      "text": "Checkmate ends the game, yet the king and the pawn both go back into the exact same wooden box.",
+      "author": "Italian Proverb",
+      "source": "Traditional Chess Lore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-21",
+      "text": "Trust everyone at the card table, but always cut the deck yourself.",
+      "author": "Finley Peter Dunne",
+      "source": "Mr. Dooley Says",
+      "difficulty": "quick"
+    },
+    {
+      "id": "game-22",
+      "text": "The most dangerous move in any strategy game is the quiet one that looks completely harmless for three turns.",
+      "author": "Gazette Games Desk",
+      "source": "Tabletop Tactics",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-23",
+      "text": "To play well, you must balance bold imagination with the cold arithmetic of counting every piece on the board.",
+      "author": "Gazette Chess Column",
+      "source": "Practical Play",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-24",
+      "text": "House rules are never written down until the exact moment someone tries to win using a loophole.",
+      "author": "Gazette Parlor Desk",
+      "source": "Tabletop Law",
+      "difficulty": "standard"
+    },
+    {
+      "id": "game-25",
+      "text": "The best bluff works not because your face is blank, but because your story actually makes sense.",
+      "author": "Gazette Card Column",
+      "source": "Poker Psychology",
+      "difficulty": "standard"
+    }
+  ]
+}

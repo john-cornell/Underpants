@@ -1,0 +1,184 @@
+{
+  "id": "nature-and-wanderlust",
+  "title": "Nature, Sea & Wanderlust",
+  "description": "Classic reflections on wilderness, voyages, mountains, and the open road.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "nat-01",
+      "text": "In every walk with nature one receives far more than he seeks.",
+      "author": "John Muir",
+      "source": "Steep Trails",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-02",
+      "text": "The mountains are calling and I must go.",
+      "author": "John Muir",
+      "source": "Letter to Sarah Muir Galloway, 1873",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-03",
+      "text": "When we try to pick out anything by itself, we find it hitched to everything else in the universe.",
+      "author": "John Muir",
+      "source": "My First Summer in the Sierra",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-04",
+      "text": "Adopt the pace of nature: her secret is patience.",
+      "author": "Ralph Waldo Emerson",
+      "source": "Essays",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-05",
+      "text": "The earth laughs in flowers.",
+      "author": "Ralph Waldo Emerson",
+      "source": "Hamatreya",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-06",
+      "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+      "author": "Ralph Waldo Emerson",
+      "source": "Attributed Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-07",
+      "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life.",
+      "author": "Henry David Thoreau",
+      "source": "Walden",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-08",
+      "text": "Heaven is under our feet as well as over our heads.",
+      "author": "Henry David Thoreau",
+      "source": "Walden",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-09",
+      "text": "An early-morning walk is a blessing for the whole day.",
+      "author": "Henry David Thoreau",
+      "source": "Journal",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-10",
+      "text": "I travel not to go anywhere, but to go. I travel for travel's sake. The great affair is to move.",
+      "author": "Robert Louis Stevenson",
+      "source": "Travels with a Donkey in the Cevennes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-11",
+      "text": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+      "author": "Robert Louis Stevenson",
+      "source": "Virginibus Puerisque",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-12",
+      "text": "There are no foreign lands. It is the traveler only who is foreign.",
+      "author": "Robert Louis Stevenson",
+      "source": "The Silverado Squatters",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-13",
+      "text": "Afoot and light-hearted I take to the open road, healthy, free, the world before me.",
+      "author": "Walt Whitman",
+      "source": "Song of the Open Road",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-14",
+      "text": "Keep your face always toward the sunshine, and shadows will fall behind you.",
+      "author": "Walt Whitman",
+      "source": "Attributed",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-15",
+      "text": "Hope is the thing with feathers that perches in the soul, and sings the tune without the words.",
+      "author": "Emily Dickinson",
+      "source": "Poems, 1891",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-16",
+      "text": "To make a prairie it takes a clover and one bee, and revery alone will do if bees are few.",
+      "author": "Emily Dickinson",
+      "source": "Poems",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-17",
+      "text": "Travel is fatal to prejudice, bigotry, and narrow-mindedness.",
+      "author": "Mark Twain",
+      "source": "The Innocents Abroad",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-18",
+      "text": "Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did do.",
+      "author": "H. Jackson Brown Jr. / Folklore",
+      "source": "Voyager's Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-19",
+      "text": "The sea, once it casts its spell, holds one in its net of wonder forever.",
+      "author": "Traditional Sea Lore",
+      "source": "Maritime Reflections",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-20",
+      "text": "Look deep into nature, and then you will understand everything better.",
+      "author": "Classic Maxim",
+      "source": "Naturalist Notes",
+      "difficulty": "quick"
+    },
+    {
+      "id": "nat-21",
+      "text": "A compass can point you north, yet only curiosity can tell you which valley is worth exploring.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Travel Desk",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-22",
+      "text": "Rain on a tin roof turns an ordinary afternoon into a small, cozy expedition indoors.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Weather Column",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-23",
+      "text": "Every old lighthouse remembers a hundred storms and never once complained about the night shift.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Coastal Dispatch",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-24",
+      "text": "Pack half the clothes and twice the curiosity, and your suitcase will still feel lighter on the way home.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Travel Desk",
+      "difficulty": "standard"
+    },
+    {
+      "id": "nat-25",
+      "text": "The horizon never gets any closer, which is precisely why sailors keep chasing it.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Maritime Column",
+      "difficulty": "standard"
+    }
+  ]
+}

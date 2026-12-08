@@ -1,0 +1,219 @@
+{
+  "id": "gazette-cryptogram-challenges",
+  "title": "Solver's Gauntlet (Original Challenges)",
+  "description": "Custom-crafted cryptogram workouts packed with tricky patterns, double-letter storms, zero-E traps, and mini-mysteries.",
+  "author": "UNDERPANTS Gazette Puzzle Masters",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "gaunt-01",
+      "text": "Bookkeepers happily scribbled woolly footnotes while balloons drifted past sleepy cobblestone streets.",
+      "author": "Puzzle Master",
+      "source": "Double-Letter Storm",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-02",
+      "text": "That tall fellow told them this theory sounded thorough, though three others thought otherwise.",
+      "author": "Puzzle Master",
+      "source": "The TH-Avalanche",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-03",
+      "text": "Wizards quietly juggling onyx flasks amazed five quirky judges by the fjord.",
+      "author": "Puzzle Master",
+      "source": "Rare-Letter Workout (Q, Z, J, X, K)",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-04",
+      "text": "Not one of our scouts saw any fox on that foggy moor, nor did anyone find a footprint.",
+      "author": "Puzzle Master",
+      "source": "123/21 Reversal Playground",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-05",
+      "text": "Running, jumping, laughing, and singing without stopping kept the whole expedition moving along.",
+      "author": "Puzzle Master",
+      "source": "ING-Ending Bonanza",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-06",
+      "text": "Suspicious shadows slipped softly past silent statues as autumn storms struck the coastal manor.",
+      "author": "Puzzle Master",
+      "source": "Alliteration Trap (S-Heavy)",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-07",
+      "text": "Curious clocks chimed midnight while a sly cat watched a shy owl fly past a bright full moon.",
+      "author": "Puzzle Master",
+      "source": "Short-Word Sprint",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-08",
+      "text": "A quirky monk who had no luck with gold built a sturdy skiff from driftwood and swam out at dusk.",
+      "author": "Puzzle Master",
+      "source": "Zero-E Gauntlet! (No letter E!)",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-09",
+      "text": "Quickly pack your warm coat, strong boots, thick scarf, and trusty map; frosty winds blow wild tonight.",
+      "author": "Puzzle Master",
+      "source": "Zero-E Gauntlet! (No letter E!)",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-10",
+      "text": "Inspecting the mansion, Detective Vance noticed mud on the rug, a warm teacup, and a missing brass compass.",
+      "author": "Puzzle Master",
+      "source": "Mini-Mystery #1",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-11",
+      "text": "The butler swore he heard footsteps on the gravel path, yet the freshly fallen snow showed only a cat's pawprints.",
+      "author": "Puzzle Master",
+      "source": "Mini-Mystery #2",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-12",
+      "text": "Inside the hollowed encyclopedia lay a folded train ticket to Vienna, two silver coins, and a cipher written in pencil.",
+      "author": "Puzzle Master",
+      "source": "Mini-Mystery #3",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-13",
+      "text": "Every action creates a reaction, yet hesitation often turns a simple decision into a grand complication.",
+      "author": "Puzzle Master",
+      "source": "ION-Ending Showcase",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-14",
+      "text": "Don't assume you're stuck when you can't spot the first vowel; contractions aren't shy about giving away clues!",
+      "author": "Puzzle Master",
+      "source": "Contraction Clinic",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-15",
+      "text": "Little riddles rattle brittle kettles while puddles ripple in the middle of the cobbled alley.",
+      "author": "Puzzle Master",
+      "source": "Double-T & Double-D Twist",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-16",
+      "text": "Sixty-six nimble squirrels swiftly stacked acorns beneath the crooked oak before the first frost arrived.",
+      "author": "Puzzle Master",
+      "source": "Woodland Tongue-Twister",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-17",
+      "text": "A tiny key unlocks a heavy chest, just as one clever guess unravels an entire paragraph of scrambled ink.",
+      "author": "Puzzle Master",
+      "source": "Solver's Philosophy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-18",
+      "text": "Why do we park on driveways and drive on parkways, while cargo travels by ship and shipments travel by truck?",
+      "author": "Puzzle Master",
+      "source": "English Paradox",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-19",
+      "text": "Beneath the creaking floorboards of the old bookshop, Clara discovered a brass astrolabe humming softly in the dark.",
+      "author": "Puzzle Master",
+      "source": "Mini-Mystery #4",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-20",
+      "text": "Never bet against a quiet librarian who knows where every rare map, secret ledger, and dusty almanac is shelved.",
+      "author": "Puzzle Master",
+      "source": "Library Lore",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-21",
+      "text": "Jazz saxophonists buzzed with dizzying vigor, dazzling crowds across five lively plazas.",
+      "author": "Puzzle Master",
+      "source": "Z-Heavy Challenge",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-22",
+      "text": "One by one, the lanterns blinked awake along the foggy pier as the midnight ferry glided silently into harbor.",
+      "author": "Puzzle Master",
+      "source": "Harbor Vignette",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-23",
+      "text": "Look closely at the smallest words first: a single letter, a pair, or a repeated ending will crack almost any code.",
+      "author": "Puzzle Master",
+      "source": "Field Manual Tip",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-24",
+      "text": "Oddly enough, coffee shops smell twice as inviting on rainy Tuesdays when your umbrella turns inside out.",
+      "author": "Puzzle Master",
+      "source": "Rainy Day Sketch",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-25",
+      "text": "An eccentric clockmaker built a watch that ran backwards, claiming it gave him extra time to think before speaking.",
+      "author": "Puzzle Master",
+      "source": "Clockwork Fable",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-26",
+      "text": "Brave explorers chart unknown islands, yet clever puzzlers chart unknown alphabets without ever leaving their armchair.",
+      "author": "Puzzle Master",
+      "source": "Armchair Explorer",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-27",
+      "text": "Too many cooks spoil the broth, yet too few cooks mean everyone eats toast for dinner again.",
+      "author": "Puzzle Master",
+      "source": "Kitchen Logic",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-28",
+      "text": "When the museum lights flickered out for six seconds, only one painting vanished: the portrait of the museum's own founder.",
+      "author": "Puzzle Master",
+      "source": "Mini-Mystery #5",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaunt-29",
+      "text": "Rhythm, glyph, myth, and lynx prove that vowels sometimes take an unannounced vacation.",
+      "author": "Puzzle Master",
+      "source": "Vowel-Shy Workout",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaunt-30",
+      "text": "Five hundred puzzles strong, and not a single letter has ever been allowed to masquerade as itself!",
+      "author": "UNDERPANTS Gazette",
+      "source": "500th Puzzle Celebration",
+      "difficulty": "standard"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "aesop-and-fables",
+  "title": "Aesop's Fables & Classic Morals",
+  "description": "Timeless lessons and witty morals from ancient fables and folklore.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "aesop-01",
+      "text": "No act of kindness, no matter how small, is ever wasted.",
+      "author": "Aesop",
+      "source": "The Lion and the Mouse",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-02",
+      "text": "Slow and steady wins the race, especially when your rival stops for a nap.",
+      "author": "Aesop (Adapted)",
+      "source": "The Tortoise and the Hare",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-03",
+      "text": "It is easy to despise what you cannot get.",
+      "author": "Aesop",
+      "source": "The Fox and the Grapes",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-04",
+      "text": "Beware the wolf in sheep's clothing; appearances are often deceiving.",
+      "author": "Aesop",
+      "source": "The Wolf in Sheep's Clothing",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-05",
+      "text": "A liar will not be believed, even when he speaks the truth.",
+      "author": "Aesop",
+      "source": "The Boy Who Cried Wolf",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-06",
+      "text": "Little by little does the trick: patience and pebbles can raise the water to the rim.",
+      "author": "Aesop (Adapted)",
+      "source": "The Crow and the Pitcher",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-07",
+      "text": "United we stand, divided we fall.",
+      "author": "Aesop",
+      "source": "The Bundle of Sticks",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-08",
+      "text": "Do not trust flatterers, for they often have their eyes on your cheese.",
+      "author": "Aesop (Adapted)",
+      "source": "The Fox and the Crow",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-09",
+      "text": "Familiarity breeds contempt, though distance often lends enchantment.",
+      "author": "Aesop",
+      "source": "The Fox and the Lion",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-10",
+      "text": "Persuasion is often more effectual than force: the warm sun succeeds where the bitter wind fails.",
+      "author": "Aesop (Adapted)",
+      "source": "The North Wind and the Sun",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-11",
+      "text": "Greed often overreaches itself and loses both the shadow and the bone.",
+      "author": "Aesop (Adapted)",
+      "source": "The Dog and His Reflection",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-12",
+      "text": "Prepare today for the wants of tomorrow; winter always arrives sooner than the grasshopper expects.",
+      "author": "Aesop (Adapted)",
+      "source": "The Ant and the Grasshopper",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-13",
+      "text": "Better beans and bacon in peace than cakes and ale in fear.",
+      "author": "Aesop",
+      "source": "The Town Mouse and the Country Mouse",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-14",
+      "text": "It is easy to propose impossible remedies; the real trick is deciding who will bell the cat.",
+      "author": "Aesop (Adapted)",
+      "source": "Belling the Cat",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-15",
+      "text": "Much wants more and loses all: never slay the goose that lays the golden eggs.",
+      "author": "Aesop (Adapted)",
+      "source": "The Goose with the Golden Eggs",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-16",
+      "text": "Please all, and you will please none.",
+      "author": "Aesop",
+      "source": "The Miller, His Son, and the Donkey",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-17",
+      "text": "Fine feathers do not make fine birds.",
+      "author": "Aesop",
+      "source": "The Jay and the Peacock",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-18",
+      "text": "Look before you leap, especially when a clever fox invites you down into a well.",
+      "author": "Aesop (Adapted)",
+      "source": "The Fox and the Goat",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-19",
+      "text": "In a time of peril, a single reliable plan is worth more than a hundred clever tricks.",
+      "author": "Aesop (Adapted)",
+      "source": "The Fox and the Cat",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-20",
+      "text": "A man is known by the company he keeps.",
+      "author": "Aesop",
+      "source": "The Ass and His Purchaser",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-21",
+      "text": "Necessity is the mother of invention, and hunger is a sharp tutor.",
+      "author": "Aesop (Adapted)",
+      "source": "Classical Fables",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-22",
+      "text": "Gratitude is the sign of noble souls.",
+      "author": "Aesop",
+      "source": "Androcles and the Lion",
+      "difficulty": "quick"
+    },
+    {
+      "id": "aesop-23",
+      "text": "We often despise what is most useful to us and admire what leads to our downfall.",
+      "author": "Aesop (Adapted)",
+      "source": "The Stag at the Pool",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-24",
+      "text": "One good turn deserves another, and even a tiny mouse can rescue a king of beasts.",
+      "author": "Aesop (Adapted)",
+      "source": "The Lion and the Mouse",
+      "difficulty": "standard"
+    },
+    {
+      "id": "aesop-25",
+      "text": "Better to bend like a reed in the storm than to stand stiff as an oak and break.",
+      "author": "Aesop (Adapted)",
+      "source": "The Oak and the Reed",
+      "difficulty": "standard"
+    }
+  ]
+}

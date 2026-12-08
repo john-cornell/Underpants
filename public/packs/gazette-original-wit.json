@@ -1,0 +1,226 @@
+{
+  "id": "gazette-original-wit",
+  "title": "The Gazette's Original Snark",
+  "description": "Brand-new original observations, cheeky commentary, and deadpan aphorisms written exclusively for UNDERPANTS — impossible to guess from memory!",
+  "author": "UNDERPANTS Gazette Staff",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "gaz-01",
+      "text": "A meeting that could have been an email will always expand to fill the entire afternoon.",
+      "author": "Gazette Office Desk",
+      "source": "Monday Edition",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-02",
+      "text": "My alarm clock and I share a deeply toxic relationship built entirely on broken promises.",
+      "author": "Gazette Morning Column",
+      "source": "Early Edition",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-03",
+      "text": "Nothing reveals true human optimism quite like buying a single bag of spinach and believing you will eat all of it.",
+      "author": "Gazette Domestic Desk",
+      "source": "Kitchen Chronicles",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-04",
+      "text": "Whenever someone says they will keep it brief, settle into your chair and order refreshments.",
+      "author": "Gazette Society Page",
+      "source": "Banquet Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-05",
+      "text": "The fastest way to find a typo is to press send and stare at the screen with quiet horror.",
+      "author": "Gazette Proofreader",
+      "source": "Typesetter's Lament",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-06",
+      "text": "I organized my desk yesterday and immediately misplaced every important document I own.",
+      "author": "Gazette Editor-in-Chief",
+      "source": "Editorial Note",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-07",
+      "text": "Cats knock glasses off tables purely to confirm that gravity has not been repealed overnight.",
+      "author": "Gazette Science Desk",
+      "source": "Feline Physics",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-08",
+      "text": "A genuine expert is simply someone who has already made all the embarrassing mistakes in private.",
+      "author": "Gazette Advice Column",
+      "source": "Dear Cryptographer",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-09",
+      "text": "Nothing tests a friendship faster than assembling flat-pack furniture with an Allen key and two leftover screws.",
+      "author": "Gazette Home Section",
+      "source": "Weekend Projects",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-10",
+      "text": "My brain operates like a browser with forty-seven tabs open, three of them frozen, and music playing from somewhere unknown.",
+      "author": "Gazette Modern Life",
+      "source": "Sunday Essay",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-11",
+      "text": "If you ever feel useless, remember there is a tiny pocket inside your jeans that holds exactly one button and nothing else.",
+      "author": "Gazette Fashion Desk",
+      "source": "Tailor's Notes",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-12",
+      "text": "An umbrella guarantees sunny skies, whereas leaving it at home summons a historic thunderstorm within twelve minutes.",
+      "author": "Gazette Weather Desk",
+      "source": "Barometer Blues",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-13",
+      "text": "Buying books and actually reading them are two completely separate hobbies that share the same bookshelf.",
+      "author": "Gazette Literary Review",
+      "source": "Bookworm Bulletin",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-14",
+      "text": "The moment you finally sit down with a hot cup of tea, you remember the one thing you left in the other room.",
+      "author": "Gazette Domestic Desk",
+      "source": "Afternoon Tea",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-15",
+      "text": "Half of adult life is saying next week should be much quieter while knowing full well it will not.",
+      "author": "Gazette Life Column",
+      "source": "Calendar Confessions",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-16",
+      "text": "No password is truly secure until even its creator can no longer remember which symbol went at the end.",
+      "author": "Gazette Tech Desk",
+      "source": "Security Notes",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-17",
+      "text": "A good nap should last twenty minutes, unless it accidentally turns into a three-hour voyage through another century.",
+      "author": "Gazette Leisure Page",
+      "source": "Sofa Chronicles",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-18",
+      "text": "The grocery cart with the squeaky wheel always chooses you; you never choose it.",
+      "author": "Gazette Market Report",
+      "source": "Aisle Four",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-19",
+      "text": "People who say money cannot buy happiness have clearly never purchased fresh warm bread on a cold morning.",
+      "author": "Gazette Bakery Beat",
+      "source": "Morning Crumbs",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-20",
+      "text": "Every household has a junk drawer filled with rubber bands, mystery keys, and batteries of uncertain allegiance.",
+      "author": "Gazette Domestic Desk",
+      "source": "Archaeology at Home",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-21",
+      "text": "The quickest way to make a five-minute errand take an hour is to promise someone you will be right back.",
+      "author": "Gazette City Desk",
+      "source": "Errand Theory",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-22",
+      "text": "Somewhere in every sock drawer lies a portal to a parallel universe populated exclusively by left socks.",
+      "author": "Gazette Science Desk",
+      "source": "Laundry Cosmology",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-23",
+      "text": "Confidence is walking into a room, forgetting why you entered, and pretending you came to inspect the thermostat.",
+      "author": "Gazette Etiquette Guide",
+      "source": "Grace Under Pressure",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-24",
+      "text": "Never judge a puzzle solver by the number of crumpled napkins covered in scribbles beside their coffee mug.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Puzzle Editor's Desk",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-25",
+      "text": "The hardest part of cooking is deciding what to eat every single evening for the rest of recorded history.",
+      "author": "Gazette Kitchen Desk",
+      "source": "Dinner Dilemma",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-26",
+      "text": "If a recipe claims it takes fifteen minutes to caramelize onions, that recipe is lying to your face.",
+      "author": "Gazette Kitchen Desk",
+      "source": "Culinary Truths",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-27",
+      "text": "Every group project has one person doing the work, one person making the slides, and one ghost who appears on presentation day.",
+      "author": "Gazette Campus Desk",
+      "source": "Teamwork Studies",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-28",
+      "text": "My phone battery lasts all day right up until the exact moment I actually need a map to get home.",
+      "author": "Gazette Tech Desk",
+      "source": "Pocket Hazards",
+      "difficulty": "standard"
+    },
+    {
+      "id": "gaz-29",
+      "text": "A polite nod and a thoughtful hmm have carried humanity through centuries of not quite hearing what the other person said.",
+      "author": "Gazette Society Page",
+      "source": "Art of Conversation",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-30",
+      "text": "Nothing makes a room feel cleaner than shoving everything off the table into a closet and closing the door swiftly.",
+      "author": "Gazette Domestic Desk",
+      "source": "Emergency Hosting",
+      "difficulty": "long"
+    },
+    {
+      "id": "gaz-31",
+      "text": "The true measure of patience is waiting for a printer to finish a page when it senses you are already late.",
+      "author": "Gazette Office Desk",
+      "source": "Paper Jam Weekly",
+      "difficulty": "standard"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "wit-and-one-liners",
+  "title": "Wit & Razor One-Liners",
+  "description": "Sharp, timeless quips from Oscar Wilde, Mark Twain, Dorothy Parker, Groucho Marx & Steven Wright.",
+  "curator": "UNDERPANTS Gazette",
+  "difficulty": "Classic",
+  "puzzles": [
+    {
+      "id": "wilde-01",
+      "text": "I can resist everything except temptation.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "category": "Wit"
+    },
+    {
+      "id": "wilde-02",
+      "text": "We are all in the gutter, but some of us are looking at the stars.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "category": "Wit"
+    },
+    {
+      "id": "wilde-03",
+      "text": "A cynic is a man who knows the price of everything and the value of nothing.",
+      "author": "Oscar Wilde",
+      "source": "Lady Windermere's Fan",
+      "category": "Satire"
+    },
+    {
+      "id": "wilde-04",
+      "text": "Experience is simply the name we give our mistakes.",
+      "author": "Oscar Wilde",
+      "source": "The Picture of Dorian Gray",
+      "category": "Observation"
+    },
+    {
+      "id": "twain-01",
+      "text": "Always tell the truth. That way, you do not have to remember anything.",
+      "author": "Mark Twain",
+      "source": "Notebook",
+      "category": "Advice"
+    },
+    {
+      "id": "twain-02",
+      "text": "Reader, suppose you were an idiot. And suppose you were a member of Congress. But I repeat myself.",
+      "author": "Mark Twain",
+      "source": "Notebook",
+      "category": "Satire"
+    },
+    {
+      "id": "twain-03",
+      "text": "Man is the only animal that blushes, or needs to.",
+      "author": "Mark Twain",
+      "source": "Following the Equator",
+      "category": "Human Nature"
+    },
+    {
+      "id": "parker-01",
+      "text": "The first thing I do in the morning is brush my teeth and sharpen my tongue.",
+      "author": "Dorothy Parker",
+      "source": "Attributed",
+      "category": "Wit"
+    },
+    {
+      "id": "parker-02",
+      "text": "This is not a novel to be tossed aside lightly. It should be thrown with great force.",
+      "author": "Dorothy Parker",
+      "source": "The New Yorker Book Review",
+      "category": "Critique"
+    },
+    {
+      "id": "marx-01",
+      "text": "I refuse to join any club that would have me as a member.",
+      "author": "Groucho Marx",
+      "source": "Letter to the Friars Club",
+      "category": "Humor"
+    },
+    {
+      "id": "marx-02",
+      "text": "Outside of a dog, a book is man's best friend. Inside of a dog, it is too dark to read.",
+      "author": "Groucho Marx",
+      "source": "Attributed",
+      "category": "Wordplay"
+    },
+    {
+      "id": "marx-03",
+      "text": "I have had a perfectly wonderful evening, but this was not it.",
+      "author": "Groucho Marx",
+      "source": "Attributed",
+      "category": "Deadpan"
+    },
+    {
+      "id": "wright-01",
+      "text": "Everywhere is walking distance if you have the time.",
+      "author": "Steven Wright",
+      "source": "Stand-up",
+      "category": "Deadpan"
+    },
+    {
+      "id": "wright-02",
+      "text": "If at first you do not succeed, then skydiving definitely is not for you.",
+      "author": "Steven Wright",
+      "source": "Stand-up",
+      "category": "Deadpan"
+    },
+    {
+      "id": "wright-03",
+      "text": "I put instant coffee in a microwave oven and almost went back in time.",
+      "author": "Steven Wright",
+      "source": "Stand-up",
+      "category": "Absurdism"
+    },
+    {
+      "id": "wright-04",
+      "text": "A clear conscience is usually the sign of a bad memory.",
+      "author": "Steven Wright",
+      "source": "Stand-up",
+      "category": "Observation"
+    }
+  ]
+}

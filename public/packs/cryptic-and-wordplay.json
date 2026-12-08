@@ -1,0 +1,177 @@
+{
+  "id": "cryptic-and-wordplay",
+  "title": "Puns, Paradoxes & Brain-Twisters",
+  "description": "Cheeky wordplay, pangrams, low-E traps, and deadpan absurdities designed to keep cryptogram solvers on their toes.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "hedberg-01",
+      "text": "An escalator can never break: it can only become stairs. Sorry for the convenience.",
+      "author": "Mitch Hedberg",
+      "source": "Strategic Grill Locations",
+      "difficulty": "standard"
+    },
+    {
+      "id": "hedberg-02",
+      "text": "Rice is great if you're really hungry and want to eat two thousand of something.",
+      "author": "Mitch Hedberg",
+      "source": "Stand-up Comedy",
+      "difficulty": "standard"
+    },
+    {
+      "id": "hedberg-03",
+      "text": "I haven't slept for ten days, because that would be too long.",
+      "author": "Mitch Hedberg",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "hedberg-04",
+      "text": "My fake plants died because I did not pretend to water them.",
+      "author": "Mitch Hedberg",
+      "source": "Stand-up Comedy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "chesterton-01",
+      "text": "Angels can fly because they can take themselves lightly.",
+      "author": "G.K. Chesterton",
+      "source": "Orthodoxy",
+      "difficulty": "quick"
+    },
+    {
+      "id": "chesterton-02",
+      "text": "The true soldier fights not because he hates what is in front of him, but because he loves what is behind him.",
+      "author": "G.K. Chesterton",
+      "source": "Illustrated London News",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lebowitz-01",
+      "text": "Think before you speak. Read before you think.",
+      "author": "Fran Lebowitz",
+      "source": "The Fran Lebowitz Reader",
+      "difficulty": "quick"
+    },
+    {
+      "id": "lebowitz-02",
+      "text": "Stand firm in your refusal to remain conscious during algebra. In real life, I assure you, there is no such thing as algebra.",
+      "author": "Fran Lebowitz",
+      "source": "Social Studies",
+      "difficulty": "long"
+    },
+    {
+      "id": "pangram-01",
+      "text": "Sphinx of black quartz, judge my vow! Pack my box with five dozen liquor jugs.",
+      "author": "Classic Pangrams",
+      "source": "Every Letter A-Z Challenge",
+      "difficulty": "standard"
+    },
+    {
+      "id": "pangram-02",
+      "text": "The five boxing wizards jump quickly while a vexed dwarf quietly zaps bulky jugs.",
+      "author": "Gazette Wordsmiths",
+      "source": "Pangram Double-Feature",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lipogram-01",
+      "text": "A bold fox jumps high, chasing a quick brown lynx through frosty woods without a tiny slip.",
+      "author": "Gazette Wordsmiths",
+      "source": "Zero-E Trap! (No letter E anywhere!)",
+      "difficulty": "long"
+    },
+    {
+      "id": "lipogram-02",
+      "text": "If you think statistical habits always win, try solving this quirky cryptographic trap without our most common symbol!",
+      "author": "Gazette Wordsmiths",
+      "source": "Zero-E Trap! (No letter E anywhere!)",
+      "difficulty": "long"
+    },
+    {
+      "id": "wordplay-01",
+      "text": "Time flies like an arrow; fruit flies like a banana.",
+      "author": "Anthony Oettinger",
+      "source": "Linguistic Garden Path",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-02",
+      "text": "I used to be indecisive, but now I'm not so sure.",
+      "author": "Classic One-Liner",
+      "source": "Paradoxical Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-03",
+      "text": "A plateau is the highest form of flattery.",
+      "author": "Classic Pun",
+      "source": "Gazette Pun Corner",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-04",
+      "text": "Nostalgia isn't what it used to be.",
+      "author": "Simone Signoret",
+      "source": "Memoir Title",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-05",
+      "text": "Never trust an atom; they make up literally everything.",
+      "author": "Science Pun",
+      "source": "Gazette Pun Corner",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-06",
+      "text": "My therapist told me time heals all wounds, so I stabbed him. Now we wait.",
+      "author": "Dark Comedy",
+      "source": "Stand-up Folklore",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wordplay-07",
+      "text": "Knowledge is knowing that a tomato is a fruit; wisdom is not putting it in a fruit salad.",
+      "author": "Miles Kington",
+      "source": "Journalism & Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wordplay-08",
+      "text": "I told my suitcase there will be no vacations this year. Now I'm dealing with emotional baggage.",
+      "author": "Gazette Pun Corner",
+      "source": "Sunday Edition",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wordplay-09",
+      "text": "Velcro: what a rip-off. Broken pencils: completely pointless.",
+      "author": "Gazette Pun Corner",
+      "source": "Double Groaner",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-10",
+      "text": "Reading while sunbathing makes you well red.",
+      "author": "Gazette Pun Corner",
+      "source": "Homophone Special",
+      "difficulty": "quick"
+    },
+    {
+      "id": "wordplay-11",
+      "text": "Cryptograms prove that underpants and cryptogram share the exact same secret skeleton.",
+      "author": "UNDERPANTS Gazette",
+      "source": "Editor's Note",
+      "difficulty": "standard"
+    },
+    {
+      "id": "wordplay-12",
+      "text": "The early bird might get the worm, but the second mouse gets the cheese.",
+      "author": "Steven Wright",
+      "source": "Deadpan Wisdom",
+      "difficulty": "standard"
+    }
+  ]
+}

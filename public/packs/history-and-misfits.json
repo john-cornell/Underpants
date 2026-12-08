@@ -1,0 +1,177 @@
+{
+  "id": "history-and-misfits",
+  "title": "History, Statesmen & Cheeky Retorts",
+  "description": "Sharp historical comebacks, battlefield strategy, and quotable wisdom across the ages.",
+  "author": "UNDERPANTS Gazette Curators",
+  "version": "1.0.0",
+  "puzzles": [
+    {
+      "id": "churchill-01",
+      "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+      "author": "Winston Churchill",
+      "source": "Attributed Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "churchill-02",
+      "text": "History will be kind to me for I intend to write it.",
+      "author": "Winston Churchill",
+      "source": "House of Commons, 1948",
+      "difficulty": "quick"
+    },
+    {
+      "id": "churchill-03",
+      "text": "If you are going through hell, keep going.",
+      "author": "Winston Churchill",
+      "source": "Attributed Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "churchill-04",
+      "text": "Democracy is the worst form of government, except for all the others that have been tried from time to time.",
+      "author": "Winston Churchill",
+      "source": "House of Commons, 1947",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lincoln-01",
+      "text": "Better to remain silent and be thought a fool than to speak and to remove all doubt.",
+      "author": "Abraham Lincoln",
+      "source": "Attributed Proverb",
+      "difficulty": "standard"
+    },
+    {
+      "id": "lincoln-02",
+      "text": "Give me six hours to chop down a tree and I will spend the first four sharpening the axe.",
+      "author": "Abraham Lincoln",
+      "source": "Attributed Maxim",
+      "difficulty": "standard"
+    },
+    {
+      "id": "franklin-01",
+      "text": "Three may keep a secret, if two of them are dead.",
+      "author": "Benjamin Franklin",
+      "source": "Poor Richard's Almanack",
+      "difficulty": "quick"
+    },
+    {
+      "id": "franklin-02",
+      "text": "In this world nothing can be said to be certain, except death and taxes.",
+      "author": "Benjamin Franklin",
+      "source": "Letter to Jean-Baptiste Le Roy, 1789",
+      "difficulty": "standard"
+    },
+    {
+      "id": "franklin-03",
+      "text": "Guests, like fish, begin to smell after three days.",
+      "author": "Benjamin Franklin",
+      "source": "Poor Richard's Almanack",
+      "difficulty": "quick"
+    },
+    {
+      "id": "franklin-04",
+      "text": "Well done is better than well said.",
+      "author": "Benjamin Franklin",
+      "source": "Poor Richard's Almanack",
+      "difficulty": "quick"
+    },
+    {
+      "id": "eleanor-01",
+      "text": "Great minds discuss ideas; average minds discuss events; small minds discuss people.",
+      "author": "Eleanor Roosevelt",
+      "source": "Attributed Epigram",
+      "difficulty": "standard"
+    },
+    {
+      "id": "eleanor-02",
+      "text": "No one can make you feel inferior without your consent.",
+      "author": "Eleanor Roosevelt",
+      "source": "This Is My Story",
+      "difficulty": "quick"
+    },
+    {
+      "id": "teddy-01",
+      "text": "Speak softly and carry a big stick; you will go far.",
+      "author": "Theodore Roosevelt",
+      "source": "Letter to Henry Sprague, 1900",
+      "difficulty": "quick"
+    },
+    {
+      "id": "teddy-02",
+      "text": "Comparison is the thief of joy.",
+      "author": "Theodore Roosevelt",
+      "source": "Attributed Maxim",
+      "difficulty": "quick"
+    },
+    {
+      "id": "suntzu-01",
+      "text": "Appear weak when you are strong, and strong when you are weak.",
+      "author": "Sun Tzu",
+      "source": "The Art of War",
+      "difficulty": "quick"
+    },
+    {
+      "id": "suntzu-02",
+      "text": "The supreme art of war is to subdue the enemy without fighting.",
+      "author": "Sun Tzu",
+      "source": "The Art of War",
+      "difficulty": "quick"
+    },
+    {
+      "id": "suntzu-03",
+      "text": "In the midst of chaos, there is also opportunity.",
+      "author": "Sun Tzu",
+      "source": "The Art of War",
+      "difficulty": "quick"
+    },
+    {
+      "id": "shaw-01",
+      "text": "The single biggest problem in communication is the illusion that it has taken place.",
+      "author": "George Bernard Shaw",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "shaw-02",
+      "text": "Never wrestle with pigs. You both get dirty and the pig likes it.",
+      "author": "George Bernard Shaw",
+      "source": "Attributed Wit",
+      "difficulty": "standard"
+    },
+    {
+      "id": "johnson-01",
+      "text": "When a man is tired of London, he is tired of life; for there is in London all that life can afford.",
+      "author": "Samuel Johnson",
+      "source": "Boswell's Life of Johnson",
+      "difficulty": "standard"
+    },
+    {
+      "id": "johnson-02",
+      "text": "Patriotism is the last refuge of a scoundrel.",
+      "author": "Samuel Johnson",
+      "source": "Boswell's Life of Johnson",
+      "difficulty": "quick"
+    },
+    {
+      "id": "berra-01",
+      "text": "It is tough to make predictions, especially about the future.",
+      "author": "Yogi Berra",
+      "source": "Baseball & Wit",
+      "difficulty": "quick"
+    },
+    {
+      "id": "berra-02",
+      "text": "Nobody goes there anymore. It's too crowded.",
+      "author": "Yogi Berra",
+      "source": "Yogi-isms",
+      "difficulty": "quick"
+    },
+    {
+      "id": "berra-03",
+      "text": "When you come to a fork in the road, take it.",
+      "author": "Yogi Berra",
+      "source": "Yogi-isms",
+      "difficulty": "quick"
+    }
+  ]
+}
